@@ -305,8 +305,8 @@ table fct_player_rolling_form
 				let
 				    Kaynak = GoogleBigQuery.Database([Implementation="2.0"]),
 				    #"workintech-working_Database" = Kaynak{[Name="workintech-working",Kind="Database"]}[Data],
-				    nexus_football_mart_Schema = #"workintech-working_Database"{[Name="nexus_football_mart",Kind="Schema"]}[Data],
-				    fct_player_rolling_form_Table = nexus_football_mart_Schema{[Name="fct_player_rolling_form",Kind="Table"]}[Data]
+				    nexusena_football_mart_Schema = #"workintech-working_Database"{[Name="nexusena_football_mart",Kind="Schema"]}[Data],
+				    fct_player_rolling_form_Table = nexusena_football_mart_Schema{[Name="fct_player_rolling_form",Kind="Table"]}[Data]
 				in
 				    fct_player_rolling_form_Table
 

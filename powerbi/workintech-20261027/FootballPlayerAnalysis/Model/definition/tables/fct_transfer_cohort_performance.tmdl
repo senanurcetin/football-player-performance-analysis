@@ -194,7 +194,7 @@ table fct_transfer_cohort_performance
 				let
 				    Source = GoogleBigQuery.Database([Implementation="2.0",UseStorageApi=false,BillingProject="workintech-working"]),
 				    #"workintech-working" = Source{[Name="workintech-working"]}[Data],
-				    football_mart_Schema = #"workintech-working"{[Name="nexus_football_mart",Kind="Schema"]}[Data],
+				    football_mart_Schema = #"workintech-working"{[Name="nexusena_football_mart",Kind="Schema"]}[Data],
 				    fct_transfer_cohort_performance_Table = football_mart_Schema{[Name="fct_transfer_cohort_performance",Kind="Table"]}[Data]
 				in
 				    fct_transfer_cohort_performance_Table

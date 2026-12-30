@@ -27,9 +27,9 @@ class WorkintechSourcePortabilityTests(unittest.TestCase):
 
     def test_workintech_migration_requires_separate_namespace(self):
         text = MIGRATION.read_text(encoding="utf8")
-        self.assertIn("nexus_football_raw", text)
-        self.assertIn("nexus_football_mart", text)
-        self.assertIn("nexus_football_ml", text)
+        self.assertIn("nexusena_football_raw", text)
+        self.assertIn("nexusena_football_mart", text)
+        self.assertIn("nexusena_football_ml", text)
         self.assertIn("NOT VERIFIED", text)
         self.assertIn("No cloud writes", text)
 

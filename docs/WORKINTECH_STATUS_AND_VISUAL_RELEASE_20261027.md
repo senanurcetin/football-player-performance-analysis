@@ -12,8 +12,8 @@
 | Layer | Verified result | Interpretation |
 | --- | --- | --- |
 | Input archive | Kaggle davidcariboo/player-scores, 12 tables and 7,497,433 source rows | Historical archive; latest game date 6 July 2026. Not live football data. |
-| BigQuery raw | workintech-working.nexus_football_raw | Typed load, original 12 tables and source row-count checks. |
-| dbt | 46/46 models: 12 staging, 7 intermediate, 25 marts, 2 ML preparation models | Two snapshots under nexus_football_snapshots. |
+| BigQuery raw | workintech-working.nexusena_football_raw | Typed load, original 12 tables and source row-count checks. |
+| dbt | 46/46 models: 12 staging, 7 intermediate, 25 marts, 2 ML preparation models | Two snapshots under nexusena_football_snapshots. |
 | Quality | 243/243 dbt tests passed in owner's successful Verify run | Does not guarantee future data freshness. |
 | Governed ML | Seven ML outputs published and quality-checked | Predictions are estimates, not realized profit or transfer prices. |
 | Power BI physical contract | ONLINE_CONTRACT_PASS, 31/31 tables: 22 marts and 9 ML | Verifies table/column compatibility, not every interactive report behavior. |

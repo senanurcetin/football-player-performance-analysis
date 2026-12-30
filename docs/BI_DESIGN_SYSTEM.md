@@ -5,7 +5,7 @@
 
 > **Current evidence (17 October 2026).** [Actual Power BI Desktop screenshots](assets/screenshots/README.md) document nine presentation pages. Remaining refresh, detail interaction and signoff blockers are in [Project status](PROJECT_STATUS.md). Historical implementation notes below retain their original chronology.
 
-The visual target is the NEXUSENA portfolio artwork in `nexus-web-v2/public/project-previews/football-player-performance-analysis-artwork.svg`. This is a **design reference, not a report screenshot**.
+The visual target is the NEXUSENA portfolio artwork in `nexusena-web-v2/public/project-previews/football-player-performance-analysis-artwork.svg`. This is a **design reference, not a report screenshot**.
 
 | Role | Color |
 |---|---|
