@@ -20,7 +20,7 @@
                 "ResourcePackageItem": {
                   "PackageName": "RegisteredResources",
                   "PackageType": 1,
-                  "ItemName": "NEXUS_Official_Transparent_Logo.png"
+                  "ItemName": "NEXUSENA_Official_Transparent_Logo.png"
                 }
               }
             }
@@ -61,7 +61,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Official NEXUS transparent wordmark with cyan-blue-lavender gradient X.'"
+                  "Value": "'Official NEXUSENA transparent wordmark with cyan-blue-lavender gradient X.'"
                 }
               }
             }

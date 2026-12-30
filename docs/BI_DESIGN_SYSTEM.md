@@ -1,11 +1,11 @@
-# NEXUS Power BI design system
+# NEXUSENA Power BI design system
 
-**CURRENT VISUAL REFERENCES (27 October):** [Real nine-page montage](assets/screenshots/NEXUS_Football_Page_Gallery.png) and [individual screenshot gallery](assets/screenshots/README.md) reflect the latest user-visible NEXUS midnight palette, navigation, and report typography. Value axes and tooltip currency/percentage format issues identified on pages 06 and both hidden tooltips remain open; do not standardize the incorrect M% units.
+**CURRENT VISUAL REFERENCES (27 October):** [Real nine-page montage](assets/screenshots/NEXUSENA_Football_Page_Gallery.png) and [individual screenshot gallery](assets/screenshots/README.md) reflect the latest user-visible NEXUSENA midnight palette, navigation, and report typography. Value axes and tooltip currency/percentage format issues identified on pages 06 and both hidden tooltips remain open; do not standardize the incorrect M% units.
 
 
 > **Current evidence (17 October 2026).** [Actual Power BI Desktop screenshots](assets/screenshots/README.md) document nine presentation pages. Remaining refresh, detail interaction and signoff blockers are in [Project status](PROJECT_STATUS.md). Historical implementation notes below retain their original chronology.
 
-The visual target is the NEXUS portfolio artwork in `nexus-web-v2/public/project-previews/football-player-performance-analysis-artwork.svg`. This is a **design reference, not a report screenshot**.
+The visual target is the NEXUSENA portfolio artwork in `nexus-web-v2/public/project-previews/football-player-performance-analysis-artwork.svg`. This is a **design reference, not a report screenshot**.
 
 | Role | Color |
 |---|---|
@@ -28,13 +28,13 @@ This design system retains the useful, non-productization source rules from the 
 
 - **Canonical editable source** is `powerbi/workspace/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip`, connected through `GoogleBigQuery.Database` to governed football marts. A separately stored `powerbi/offline-demo` PBIP uses **synthetic fixture data** and must remain visibly distinguished; never substitute demo values or screenshots for historical production evidence.
 - Preserve the **13 native PBIR pages** (nine presentation, two player drillthrough and two tooltip) and their existing fields, DAX, filters, navigation and resource-package references when changing visual styling. Keep analytics headings, tooltips and selected-player details in English; preserve clear metric denominators, units and non-null handling.
-- The production source includes the registered transparent **NEXUS** wordmark resource `NEXUS_Official_Transparent_Logo.png`; do not replace it with an inferred/recreated logo. Verify resource registration and readable scaling via `scripts/check_powerbi_portfolio.py` and actual Desktop visual review.
+- The production source includes the registered transparent **NEXUSENA** wordmark resource `NEXUSENA_Official_Transparent_Logo.png`; do not replace it with an inferred/recreated logo. Verify resource registration and readable scaling via `scripts/check_powerbi_portfolio.py` and actual Desktop visual review.
 - Use the defined navy/blue/cyan/lavender palette with readable contrast, descriptive alt text, no clipped plots, and no claim of causal effects from descriptive transfer comparisons. Model valuations are estimates, not realized transfer prices.
 - **Static tests are not Desktop acceptance.** The [visual QA matrix](POWER_BI_VISUAL_QA.md), [dated screenshot/KPI audit](POWER_BI_HISTORICAL_VALUE_AUDIT_20261018.md), and [canonical project status](PROJECT_STATUS.md) independently record what was and was not verified.
 
 ## Current PBIR canvas contract (13 October 2026)
 
-The **current** editable PBIR uses a unified NEXUS dark background for the nine analytics and drillthrough pages. Home and Closing use the deeper hero navy. The two compact, hidden tooltip pages are **not** normal report tabs; the current PBIR canvas table below records **dark `#091E33` backgrounds**, not the earlier pale experimental design. Prior pastel full-page designs are historical and must not be described as the present source.
+The **current** editable PBIR uses a unified NEXUSENA dark background for the nine analytics and drillthrough pages. Home and Closing use the deeper hero navy. The two compact, hidden tooltip pages are **not** normal report tabs; the current PBIR canvas table below records **dark `#091E33` backgrounds**, not the earlier pale experimental design. Prior pastel full-page designs are historical and must not be described as the present source.
 
 This table describes the actual `Report/definition/pages/*/page.json` backgrounds in **both** editions; `offline-demo` now uses the same clean page-tab names as production, but retains an explicit, readable synthetic-data disclosure on every full-size page. The two contextual tooltips are bound to these clearly disclosed synthetic parent pages. There is no implied production-data provenance.
 
@@ -56,13 +56,13 @@ This table describes the actual `Report/definition/pages/*/page.json` background
 | `tooltip_pred_p012` | Tooltip Prediction | Hidden tooltip (560×320) | `#091E33` |
 <!-- CURRENT_PBIR_CANVASES_END -->
 
-Individual visual surfaces and chart layouts remain deliberately asymmetric; unified **page** backgrounds do not mean identical dashboards. Native chart panels use integrated NEXUS graphite surfaces with light accessible labels under the current V3 fallback theme; existing per-visual styles may override that default. The blue/cyan/lavender data palette is controlled by the registered theme **and** per-visual overrides; verify both at 100% zoom in Desktop. This is source-level documentation, not evidence of a successful render or data refresh.
+Individual visual surfaces and chart layouts remain deliberately asymmetric; unified **page** backgrounds do not mean identical dashboards. Native chart panels use integrated NEXUSENA graphite surfaces with light accessible labels under the current V3 fallback theme; existing per-visual styles may override that default. The blue/cyan/lavender data palette is controlled by the registered theme **and** per-visual overrides; verify both at 100% zoom in Desktop. This is source-level documentation, not evidence of a successful render or data refresh.
 
 ## One current presentation, no redundant asset mirrors (13 October 2026)
 
 - The current presentation is the **single editable PBIR report**, with two intentional source variants: `workspace` (BigQuery) and `offline-demo` (deterministic synthetic fixtures). Neither variant is a legacy slide deck.
 - Home and Closing use a consistent navy editorial treatment, with distinct headlines (`THE GAME, IN DATA.` / `EVIDENCE DRIVES DECISIONS.`). Home navigation is typographic rather than decorative emoji buttons; all Power BI page-navigation references remain intact.
-- The nine analytics/drillthrough pages share the NEXUS `#091E33` page canvas while retaining differentiated native chart layouts; the two contextual tooltip pages use the **dark `#091E33`** background shown in the source contract above.
+- The nine analytics/drillthrough pages share the NEXUSENA `#091E33` page canvas while retaining differentiated native chart layouts; the two contextual tooltip pages use the **dark `#091E33`** background shown in the source contract above.
 - Seven duplicate PNG resources in each variant's *project-root* `StaticResources/RegisteredResources` folder were byte-identical to their correctly registered copies under `Report/StaticResources/RegisteredResources`. The **14 redundant mirrors (18,263,794 bytes in tracked file sizes)** have been deleted; the seven assets still referenced in the registered PBIR resource package are retained in both variants.
 - Historical green Power BI galleries and superseded editorial cover illustrations remain excluded from this repository. **Do not add separate PDF/PPTX exports or replacement mockup PNGs** solely to represent this source report.
 
@@ -70,7 +70,7 @@ These statements are based on Git trees, SHA equivalence and PBIR JSON inspectio
 
 ## Versioned, report-wide implementation
 
-The current source theme is `Report/StaticResources/RegisteredResources/NEXUSMidnight-20261012-v2.json`, registered in `Report/definition/report.json` in **both** the workspace and offline-demo reports. It defines standard visual-title typography, white content panels and subtle blue borders for 13 native visual types. It is a fallback: explicit `visual.json` formatting can take precedence, so further hardcoded color sweeps and Desktop contrast checks remain required.
+The current source theme is `Report/StaticResources/RegisteredResources/NEXUSENAMidnight-20261012-v2.json`, registered in `Report/definition/report.json` in **both** the workspace and offline-demo reports. It defines standard visual-title typography, white content panels and subtle blue borders for 13 native visual types. It is a fallback: explicit `visual.json` formatting can take precedence, so further hardcoded color sweeps and Desktop contrast checks remain required.
 
 The 11 full-size pages use 1280 × 720 layouts. The two report-page tooltips are registered as hidden 560 × 320 `ActualSize` pages because their existing charts are laid out across that width. Tooltip pages are not normal report navigation destinations. All meaningful demo screenshots must include an explicit synthetic-data indicator.
 
@@ -78,17 +78,17 @@ At least 36 primary chart/KPI objects per report edition now have descriptive `v
 
 For page-level delivery progress, check [the all-dashboard development plan](archive/powerbi/POWER_BI_ALL_DASHBOARDS_PLAN.md), then [the render/refresh acceptance gate](POWER_BI_VISUAL_QA.md). A source-level theme commit is **not** evidence of a visually passed Power BI Desktop report.
 
-## Canonical NEXUS logo in editable Football Power BI (13 October 2026)
+## Canonical NEXUSENA logo in editable Football Power BI (13 October 2026)
 
-The **original** `nexus-web-v2/public/nexus-logo-canva.png` has been transferred
+The **original** `nexus-web-v2/public/nexusena-logo-canva.png` has been transferred
 byte-for-byte to the Football repository; its original Git blob SHA is
 `e8a72df6f117ef1cbcc0002e28395b50cc752c74`.
-The destination resource is `Report/StaticResources/RegisteredResources/nexus-brand-original-20261013.png`,
+The destination resource is `Report/StaticResources/RegisteredResources/nexusena-brand-original-20261013.png`,
 registered as an `Image` in **both** production and synthetic report manifests.
 It is not a newly generated or imitation logo.
 
 Eleven full-size pages (nine user-visible and two hidden drillthroughs) have
-one NEXUS `image` visual each using a PBIR `ResourcePackageItem` expression,
+one NEXUSENA `image` visual each using a PBIR `ResourcePackageItem` expression,
 rather than a remote URL or flattened screenshot. Home/Closing place it as
 editorial hero art; the seven analytics pages keep it in the 72px navy
 masthead; drillthrough pages carry a smaller logo.
@@ -98,7 +98,7 @@ No model queries, relationships, DAX or PageNavigation links are modified.
 Home text widths and three analytic headings reserve space for the logo;
 the logo must not cover analytic charts or demo provenance watermarks.
 
-**Local QA:** `python -m unittest discover -s tests -p 'test_powerbi_nexus_logo.py'`.
+**Local QA:** `python -m unittest discover -s tests -p 'test_powerbi_nexusena_logo.py'`.
 Static validation checks image SHA, resource registration, references and bounds.
 A real Power BI Desktop open/refresh is still required to validate image
 rendering, small-logo legibility and visual contrast before portfolio use.
@@ -149,9 +149,9 @@ or new data models. Source test:
 Power BI Desktop rendering, table horizontal scrolling and full-resolution
 column clipping remain an independent **HOLD** criterion.
 
-## NEXUS Desktop screenshot corrections — 13 October 2026
+## NEXUSENA Desktop screenshot corrections — 13 October 2026
 
-For compact page mastheads the registered `nexus-wordmark-crop.svg` wraps the
+For compact page mastheads the registered `nexusena-wordmark-crop.svg` wraps the
 **unmodified, byte-identical canonical PNG** in a centered viewBox crop. This
 removes the oversized circular dark padding from the source artwork; the
 underlying logo pixels are not redrawn. The original square PNG remains on
@@ -159,7 +159,7 @@ Home and Closing as hero artwork and in the resource manifest for provenance.
 
 The nine analysis/detail pages use `#091E33` canvas, with `#071829` outspace;
 Home/Closing retain `#071829` editorial navy. All 8 theme data colours have
-been aligned with the restrained NEXUS blue/cyan/lavender palette. Primary
+been aligned with the restrained NEXUSENA blue/cyan/lavender palette. Primary
 Performance KPI cards use navy `#102B47` surfaces, white values and pale labels
 instead of translucent gray/maroon.
 
@@ -167,7 +167,7 @@ instead of translucent gray/maroon.
 cropped embedded PNG SVG, restore the original PNG reference rather than
 publishing a missing brand asset. This remains a Desktop acceptance gate.
 
-## Integrated NEXUS signature system (13 October 2026)
+## Integrated NEXUSENA signature system (13 October 2026)
 
 The original brand artwork is no longer treated as a floating dashboard decoration. It is now a **small editorial signature**, integrated with native Power BI geometry:
 

@@ -1,4 +1,4 @@
-"""Runtime-screenshot regressions: real English prediction quality, NEXUS palette, safe headers.
+"""Runtime-screenshot regressions: real English prediction quality, NEXUSENA palette, safe headers.
 
 Power BI Desktop screenshots and refreshed runtime rendering are a separate acceptance gate.
 """

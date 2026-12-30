@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — current verification status
+# NEXUSENA Football Intelligence — current verification status
 
 **Current date: 28 October 2026.** This is the **single current project-status document**. **Project objective:** an advanced, noncommercial Data Engineering + Data Analytics + Machine Learning + Power BI research/portfolio project. It is **not intended to become a commercial product**. Dated investigations are preserved separately; outdated research limitations are not automatically the present Desktop model status.
 

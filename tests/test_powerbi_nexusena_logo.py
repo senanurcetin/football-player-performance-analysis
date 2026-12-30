@@ -1,4 +1,4 @@
-"""Source-only acceptance for the canonical NEXUS logo in editable PBIR reports.
+"""Source-only acceptance for the canonical NEXUSENA logo in editable PBIR reports.
 
 This verifies bytes, registry, PBIR image URLs and basic geometry.
 Power BI Desktop render and visual contrast still require manual acceptance.
@@ -11,10 +11,10 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-IMAGE = "nexus-brand-original-20261013.png"
-CROPPED = "nexus-wordmark-crop.svg"
-OFFICIAL = "NEXUS_Official_Transparent_Logo.png"
-OFFICIAL_GIT_BLOB = "6faaa1ec7fd4a849c3cffe3fa424f3aba9fe9ab6"
+IMAGE = "nexusena-brand-original-20261013.png"
+CROPPED = "nexusena-wordmark-crop.svg"
+OFFICIAL = "NEXUSENA_Official_Transparent_Logo.png"
+OFFICIAL_GIT_BLOB = "a2b9973651c62d7c8da4f3171cb909c31a591094"
 ORIGINAL_BLOB = "e8a72df6f117ef1cbcc0002e28395b50cc752c74"
 PAGES = (
     "5cb4db7e746975558322",  # Home
@@ -45,7 +45,7 @@ def git_blob_sha(blob: bytes) -> str:
     return hashlib.sha1(f"blob {len(blob)}\0".encode() + blob).hexdigest()
 
 
-class NexusLogoSourceContract(unittest.TestCase):
+class NexusenaLogoSourceContract(unittest.TestCase):
     def test_exact_canonical_brand_asset_in_both_source_editions(self):
         payloads = []
         for edition in ("workspace", "offline-demo"):
@@ -64,7 +64,7 @@ class NexusLogoSourceContract(unittest.TestCase):
             report = ROOT / "powerbi" / edition / "FootballPlayerAnalysis" / "Report"
             asset = (report / "StaticResources" / "RegisteredResources" / OFFICIAL).read_bytes()
             self.assertEqual(git_blob_sha(asset), OFFICIAL_GIT_BLOB)
-            self.assertEqual(len(asset), 25_171)
+            self.assertEqual(len(asset), 25_607)
             package = read_json(report / "definition" / "report.json")
             registered = next(x for x in package["resourcePackages"]
                               if x["name"] == "RegisteredResources")

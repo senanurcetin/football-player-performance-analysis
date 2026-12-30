@@ -5,7 +5,7 @@
 
 > **Production Desktop handoff:** [Open the real BigQuery PBIP and record source checks](../../POWER_BI_DESKTOP_HANDOFF.md). Run `python scripts/check_powerbi_release_handoff.py --output powerbi-handoff.json` from the repository root. Passing source checks does not remove Desktop/BigQuery acceptance HOLD.
 
-> **New visual refinement roadmap:** [NEXUS Football typography, page hierarchy, navigation and Desktop acceptance](POWER_BI_VISUAL_REFINEMENT_ROADMAP.md). ML Reliability table typography is improved at **source level** in both editions; real Desktop acceptance is still required.
+> **New visual refinement roadmap:** [NEXUSENA Football typography, page hierarchy, navigation and Desktop acceptance](POWER_BI_VISUAL_REFINEMENT_ROADMAP.md). ML Reliability table typography is improved at **source level** in both editions; real Desktop acceptance is still required.
 
 ## Güncel plan — 13 Ekim 2026 / PR #44 sonrası
 
@@ -19,7 +19,7 @@
 | Sentetik `dim_clubs` (6/6) | PR #44 ile `average_age` ve `foreigners_percentage` alanlarındaki toplam 12 tırnaklı sayısal literal sayısal değerlere çevrildi; kaynak testi eklendi | Offline-demo Desktop refresh sonrası 6 satır / 0 error ve ilişki doğrulaması |
 | Gerçek `fct_club_risk_profile` (6 hata bildirimi) | PR #42 ile 13 kolon sözleşmesi ve read-only BigQuery triage dokümanı eklendi; üretim modeline dokunulmadı | Hatalı Power Query adımı, kolon, hata metni, BigQuery şema/örnek satır farkı; gerçek refresh 0 error |
 | Demo/production ayrımı | `workspace` gerçek BigQuery; `offline-demo` sentetik `#table` tabloları; üretimde DEMO ibareleri yok | Üretim ekranındaki tüm KPI'lar için gerçek veri kökeni; demo ekranlarında SYNTHETIC uyarısının korunması |
-| NEXUS logo | Orijinal PNG kayıtlı; 9 analiz/detail masthead için içine özgün PNG gömülü kırpılmış SVG; Home/Closing hero orijinal görsel | Desktop'ta SVG kaynak çözümleme, boyut, netlik ve başlık çakışması kontrolü |
+| NEXUSENA logo | Orijinal PNG kayıtlı; 9 analiz/detail masthead için içine özgün PNG gömülü kırpılmış SVG; Home/Closing hero orijinal görsel | Desktop'ta SVG kaynak çözümleme, boyut, netlik ve başlık çakışması kontrolü |
 | Global görsel sistem | 9 analitik/detail sayfada `#091E33`, Home/Closing'de `#071829`; grafik paleti mavi/cyan/lavender; KPI ve detay sayfa kaçakları kaynakta düzeltildi | 13 sayfada gerçek 100% zoom kontrast, sonradan baskın çıkan object-level stiller ve tooltip görünümü |
 | Sayfa akışı | 13 PBIR sayfası: 9 görünür, 2 gizli drillthrough, 2 tooltip; Home 7 modül, footer 6 analiz sayfasında yenilendi | Tıklama, keyboard-focus, selected-state, çapraz filtre, drillthrough/tooltip ve footer kapanma testi |
 | Veri tabloları | Transfer tablosu 362→615 px genişletildi, değerleme başlıkları birimleriyle sadeleştirildi | Gerçek satırlarla kolon kırpılması, scroll, toplam satırı, veri tipleri ve ölçü biçimi |
@@ -36,7 +36,7 @@
 4. Production BigQuery refresh sonucu **0 conversion error**; tablo satır sayısı, club_id anahtarları, risk kategori ve kaynak mart metrikleri uzlaştırılmış olmalı.
 
 **P0-B — Tek ürün kimliği ve okunabilirlik (kaynak hazır, görsel kabul açık)**
-1. Home/Closing `#071829`, analitik/detail `#091E33` koyu NEXUS yüzeyini Desktop'ta doğrula; iki tooltip'in açık mavi bağlamsal yüzeyini ayrıca kontrasttan geçir. Eski açık/lavanta sayfa zeminlerini anlatan dokümantasyon, güncel PBIR ile eşitlenmeli.
+1. Home/Closing `#071829`, analitik/detail `#091E33` koyu NEXUSENA yüzeyini Desktop'ta doğrula; iki tooltip'in açık mavi bağlamsal yüzeyini ayrıca kontrasttan geçir. Eski açık/lavanta sayfa zeminlerini anlatan dokümantasyon, güncel PBIR ile eşitlenmeli.
 2. Kırpılmış wordmark'ı Desktop'ta yükle; resmi logo okunaklı olmalı ve karanlık yuvarlak padding görünmemeli. Desteklenmiyorsa sahte/eksik logo yayımlamak yerine orijinal PNG'ye dön.
 3. Eski pembe/somon/mint/yeşil serileri treemap, scatter, tablolardaki striping, ML ve iki detay sayfasında tek tek kontrol et; semantik uyarı rengi dışında palet dışına çıkma.
 4. Alt navigasyon ve sol rail ilk kez kullanan bir kişinin sayfa hedeflerini okuyabileceği şekilde incelenmeli: ikon + kısa metin, aktif/hover/focus durumları, yeterli tıklama alanı. Kaynakta yalnız H/P/S/C/T/V/M monogramları bırakılmış olması UX kabulü değildir; ML Reliability'ye erişimi açıkça denetle.
@@ -46,7 +46,7 @@
 
 | Sayfa / tür | Değişikliklerden kalan ürün düzeyi kontrol |
 | --- | --- |
-| Home | Büyük orijinal NEXUS logo, net hero tipografi, 7 anlamlı modül kartı, tüm linklerin doğru hedefi ve odağı |
+| Home | Büyük orijinal NEXUSENA logo, net hero tipografi, 7 anlamlı modül kartı, tüm linklerin doğru hedefi ve odağı |
 | Player Performance | 5 koyu KPI kartında değer/label kontrastı, per-90/Top N semantiği, slicer, tooltip ve görsel kalabalık |
 | Player Segmentation | Gerçek grup dağılımı, market-value yatay karşılaştırma, düzgün treemap/bar eksenleri ve küçük etiketler |
 | Club & League | Win-rate % gösterimi, eksi gol farkı, kulüp/lig slicer, kulüp risk verisiyle ilişki |
@@ -59,7 +59,7 @@
 | İki tooltip | 560×320 küçük tuvalde taşma yok, filtre bağlamı ve hover doğru; dashboard sayfası gibi sunulmaz |
 
 **P2 — Test ve ürün kabulü**
-1. Yerelde **CI kotası harcamadan** `python scripts/check_powerbi_project.py`, `python scripts/check_powerbi_offline_demo.py`, `python scripts/audit_powerbi_visuals.py`, `python scripts/audit_powerbi_layout.py`, `python scripts/check_powerbi_nexus_product.py`, `python -m unittest discover -s tests -p 'test_powerbi_*.py'` çalıştır; exit code ve uyarıları kayıt altına al.
+1. Yerelde **CI kotası harcamadan** `python scripts/check_powerbi_project.py`, `python scripts/check_powerbi_offline_demo.py`, `python scripts/audit_powerbi_visuals.py`, `python scripts/audit_powerbi_layout.py`, `python scripts/check_powerbi_nexusena_product.py`, `python -m unittest discover -s tests -p 'test_powerbi_*.py'` çalıştır; exit code ve uyarıları kayıt altına al.
 2. Power BI Desktop'ta 9 görünür + 2 gizli drillthrough + 2 tooltip olmak üzere **13 sayfa** için screenshot matrix oluştur. En az 100% zoom'da tekst kırpma, taşma, renk ve etkileşim incelemesi kaydet.
 3. Gerçek BigQuery'ye karşı satır/anahtar/metrik/kur/para birimi / veri tazeliği karşılaştırması yap; 365d outcome vs ML prediction terminolojisi doğru olmalı.
 4. Yalnızca **üretim workspace** render'ından alınmış, doğrulanmış ekran görüntülerini portfolyo için kullan. Demo capture yayımlanırsa kaynak açıklaması mutlaka görünür kalmalı.
@@ -80,13 +80,13 @@
 
 ## Deliverable standard
 
-Every page must be structurally valid, obey NEXUS navy/blue identity, have meaningful chart bindings and readable labels, allow safe navigation, and carry honest data provenance. Never treat static JSON inspection as a Power BI Desktop test. Synthetic outputs must not be presented as real football or model-quality results.
+Every page must be structurally valid, obey NEXUSENA navy/blue identity, have meaningful chart bindings and readable labels, allow safe navigation, and carry honest data provenance. Never treat static JSON inspection as a Power BI Desktop test. Synthetic outputs must not be presented as real football or model-quality results.
 
 ### Page-by-page inventory and remaining acceptance
 
 | PBIR page | Current source work | Power BI Desktop acceptance remaining |
 |---|---|---|
-| Home | Global NEXUS theme, page order and link-contract checks | Navigation, contrast and keyboard focus |
+| Home | Global NEXUSENA theme, page order and link-contract checks | Navigation, contrast and keyboard focus |
 | Player Performance Analysis | Theme, four primary data visual descriptions, weighted/per-90 legacy corrections | Render, rank direction, drill/filter interactions |
 | Player Segmentation | Theme, four query-bound plots and accessibility descriptions | Meaningful nonblank group results; check market-value aggregation |
 | Club & League Analysis | Theme, four plot descriptions | Win-rate units, negative goal differences, league filters |
@@ -100,14 +100,14 @@ Every page must be structurally valid, obey NEXUS navy/blue identity, have meani
 | Tooltip Transfer (hidden) | Explicit 560×320 Tooltip page binding, 2 visual descriptions | Hover trigger compatibility and values within small canvas |
 | Tooltip Prediction (hidden) | Explicit 560×320 Tooltip page binding, 2 visual descriptions | Hover context and non-interactive tooltip legibility |
 
-All 13 pages receive the registered `NEXUSMidnight-20261012-v2.json` custom report theme. It sets global fallback styling for **13 visual types** without overriding the explicit semantics or individual chart axes. A versioned RegisteredResources reference avoids Desktop caching an old `AccessibleTidal` resource.
+All 13 pages receive the registered `NEXUSENAMidnight-20261012-v2.json` custom report theme. It sets global fallback styling for **13 visual types** without overriding the explicit semantics or individual chart axes. A versioned RegisteredResources reference avoids Desktop caching an old `AccessibleTidal` resource.
 
 ## Execution stages
 
 ### Stage A — PBIR source work (changes prepared)
 
 - [x] Audit page counts, page order, theme registration, page type and source model distinctions
-- [x] Register consistent NEXUS Midnight theme in both report editions
+- [x] Register consistent NEXUSENA Midnight theme in both report editions
 - [x] Repair both tooltip pages per edition: `pageBinding.type=Tooltip`, hidden tab, `ActualSize`, 560×320
 - [x] Add metric-specific alternative text for 36 chart/KPI objects in both editions (72 files)
 - [x] Add automated whole-report page/theme/tooltip/accessibility regression tests
@@ -118,7 +118,7 @@ All 13 pages receive the registered `NEXUSMidnight-20261012-v2.json` custom repo
 
 ### Stage A.2 — Single editorial report and repository diet
 
-- [x] Give each of the 13 editable PBIR pages its own coordinated NEXUS canvas
+- [x] Give each of the 13 editable PBIR pages its own coordinated NEXUSENA canvas
 - [x] Introduce different asymmetric chart compositions on Player Segmentation and Club & League pages; preserve original Category/Y query roles
 - [x] Keep Home / Closing dark and maintain demo-versus-production naming distinction
 - [x] Remove decorative emoji page-name prefixes; move ML reliability before Closing in visible storytelling order

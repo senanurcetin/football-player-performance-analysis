@@ -16,8 +16,8 @@ Historical statements such as 'screenshots not yet captured' refer to the date o
 | [POWER_BI_DESKTOP_ISSUES_20261016.md](powerbi/POWER_BI_DESKTOP_ISSUES_20261016.md) | Desktop issue report |
 | [POWER_BI_FREE_DESKTOP_PORTFOLIO.md](powerbi/POWER_BI_FREE_DESKTOP_PORTFOLIO.md) | Free Desktop publication constraints |
 | [POWER_BI_INSTITUTIONAL_PRODUCTION_REBUILD.md](powerbi/POWER_BI_INSTITUTIONAL_PRODUCTION_REBUILD.md) | Production report architecture rebuild |
-| [POWER_BI_NEXUS_DARK_CANVAS_REBUILD.md](powerbi/POWER_BI_NEXUS_DARK_CANVAS_REBUILD.md) | Dark canvas design experiment |
-| [POWER_BI_NEXUS_THEME_V3_20261016.md](powerbi/POWER_BI_NEXUS_THEME_V3_20261016.md) | Midnight V3 theme decision |
+| [POWER_BI_NEXUSENA_DARK_CANVAS_REBUILD.md](powerbi/POWER_BI_NEXUSENA_DARK_CANVAS_REBUILD.md) | Dark canvas design experiment |
+| [POWER_BI_NEXUSENA_THEME_V3_20261016.md](powerbi/POWER_BI_NEXUSENA_THEME_V3_20261016.md) | Midnight V3 theme decision |
 | [POWER_BI_PLAYER_PERFORMANCE_PILOT.md](powerbi/POWER_BI_PLAYER_PERFORMANCE_PILOT.md) | Player-performance pilot |
 | [POWER_BI_PORTFOLIO_PRODUCTION_RELEASE_PROFILE.md](powerbi/POWER_BI_PORTFOLIO_PRODUCTION_RELEASE_PROFILE.md) | Historical release profile |
 | [POWER_BI_PROFESSIONAL_REDESIGN_EXECUTION_PLAN.md](powerbi/POWER_BI_PROFESSIONAL_REDESIGN_EXECUTION_PLAN.md) | Earlier design implementation plan |

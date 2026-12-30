@@ -12,7 +12,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 
 QA=Path(r"C:\ProgramData\SentinelX\workspace\football-recovery-20261027\powerbi-full-dedup-qa-20261028\FootballPlayerAnalysis")
-ACTIVE=Path(r"C:\Users\MONSTER\Documents\NEXUS-Football-PBI\FootballPlayerAnalysis")
+ACTIVE=Path(r"C:\Users\MONSTER\Documents\NEXUSENA-Football-PBI\FootballPlayerAnalysis")
 REPORT_DIR=Path(r"C:\ProgramData\SentinelX\workspace\football-recovery-20261027")
 BACKUPS=ACTIVE.parent/"Backups"
 def paths(base):
@@ -68,7 +68,7 @@ def preflight():
 def promote():
     pre=preflight()
     stamp=datetime.now().strftime("%Y%m%d-%H%M%S-%f")
-    stage=ACTIVE.parent/(".NEXUS-Football-dedup-staging-"+stamp)
+    stage=ACTIVE.parent/(".NEXUSENA-Football-dedup-staging-"+stamp)
     backup=BACKUPS/("FootballPlayerAnalysis-pre-dedup-acceptance-"+stamp)
     BACKUPS.mkdir(parents=True,exist_ok=True)
     if stage.exists() or backup.exists():raise RuntimeError("Staging or backup already exists")

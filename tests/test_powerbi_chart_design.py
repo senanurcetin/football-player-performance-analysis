@@ -61,7 +61,7 @@ def literal(obj):
 
 
 class TransferDashboardDesignTests(unittest.TestCase):
-    def test_real_data_visuals_have_nexus_styles_and_nonempty_queries(self):
+    def test_real_data_visuals_have_nexusena_styles_and_nonempty_queries(self):
         for mode in ("offline-demo", "workspace"):
             for name, (title, color) in EXPECTED.items():
                 with self.subTest(mode=mode, name=name):

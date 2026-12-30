@@ -45,7 +45,7 @@ def node(mode,id):
           "definition"/"pages"/PAGE/"visuals"/id/"visual.json")
     return json.loads(file.read_text(encoding="utf-8-sig"))
 def vid(role):
-    return hashlib.sha1(("NEXUS|performance|pilot|"+role).encode()).hexdigest()[:20]
+    return hashlib.sha1(("NEXUSENA|performance|pilot|"+role).encode()).hexdigest()[:20]
 def coords(x):
     p=x["position"]
     return tuple(p[k] for k in ("x","y","width","height"))

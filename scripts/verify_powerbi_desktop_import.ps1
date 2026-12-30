@@ -1,4 +1,4 @@
-# Copyright (c) NEXUS Football. Read-only local Power BI Desktop data audit.
+# Copyright (c) NEXUSENA Football. Read-only local Power BI Desktop data audit.
 # Usage: powershell -NoProfile -File scripts/verify_powerbi_desktop_import.ps1 -Output desktop-import.json
 # Requires an open, authenticated PRODUCTION PBIP. Does NOT refresh, save, click
 # Power BI, access credentials, or certify screenshots / publication.
@@ -9,7 +9,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 $result = [ordered]@{
-    tool = 'NEXUS Desktop Import Readback'
+    tool = 'NEXUSENA Desktop Import Readback'
     status = 'NOT_READY'
     source = 'Power BI Desktop local Analysis Services (read-only)'
     report_source_edition = 'UNCONFIRMED'

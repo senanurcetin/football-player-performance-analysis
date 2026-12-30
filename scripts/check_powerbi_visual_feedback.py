@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify screenshot-driven NEXUS Football PBIR source fixes without CI or Desktop.
+"""Verify screenshot-driven NEXUSENA Football PBIR source fixes without CI or Desktop.
 
 Source checks only: do NOT certify render, refresh, color contrast or DAX results.
 """

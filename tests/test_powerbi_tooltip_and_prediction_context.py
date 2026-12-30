@@ -1,4 +1,4 @@
-"""Native NEXUS tooltip and prediction-detail source contracts.
+"""Native NEXUSENA tooltip and prediction-detail source contracts.
 
 These are static PBIR checks; rendering/hover/scroll and BigQuery behavior
 require Power BI Desktop acceptance.
@@ -42,7 +42,7 @@ def literal(value: dict) -> str:
 
 
 class ContextualTooltipDesignTests(unittest.TestCase):
-    def test_tooltip_geometry_and_nexus_surface(self):
+    def test_tooltip_geometry_and_nexusena_surface(self):
         for page, spec in TOOLTIPS.items():
             for mode in ("workspace", "offline-demo"):
                 with self.subTest(page=page, mode=mode):

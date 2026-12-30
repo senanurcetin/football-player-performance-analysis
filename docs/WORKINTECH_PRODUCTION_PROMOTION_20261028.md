@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — accepted Workintech PBIP production promotion
+# NEXUSENA Football Intelligence — accepted Workintech PBIP production promotion
 
 **Date:** 28 October 2026. **Scope:** Windows desktop Power BI project source, not a Power BI Service/cloud deployment.
 
@@ -6,11 +6,11 @@
 
 ## Promoted source
 
-- **Active report:** `C:\Users\MONSTER\Documents\NEXUS-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip`
+- **Active report:** `C:\Users\MONSTER\Documents\NEXUSENA-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip`
 - **Versioned 28 October Git source:** [34-source Workintech PBIP](../powerbi/workintech-20261028/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip)
 - **Earlier dated 27 October source, preserved:** [65-source Workintech PBIP](../powerbi/workintech-20261027/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip)
 - **Acceptance QA source:** `C:\ProgramData\SentinelX\workspace\football-recovery-20261027\powerbi-full-dedup-qa-20261028\FootballPlayerAnalysis`
-- **Complete, unmodified previous active model with local data cache:** `C:\Users\MONSTER\Documents\NEXUS-Football-PBI\Backups\FootballPlayerAnalysis-pre-dedup-acceptance-20261028-010708-743756`
+- **Complete, unmodified previous active model with local data cache:** `C:\Users\MONSTER\Documents\NEXUSENA-Football-PBI\Backups\FootballPlayerAnalysis-pre-dedup-acceptance-20261028-010708-743756`
 - **Machine-readable cutover audit:** `C:\ProgramData\SentinelX\workspace\football-recovery-20261027\workintech_pbip_production_promotion_20261028.json`
 
 ### Cutover guardrails and checks

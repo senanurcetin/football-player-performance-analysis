@@ -1,14 +1,14 @@
 # Desktop Commander kotası olmadan bağımsız ML doğrulaması — 19 Ekim 2026
 
-**Kapsam:** NEXUS Football Intelligence açık kaynak araştırma deposu. **Ürünleştirme yok, ücretli BigQuery işi yok, CI tetiklemesi yok.**
+**Kapsam:** NEXUSENA Football Intelligence açık kaynak araştırma deposu. **Ürünleştirme yok, ücretli BigQuery işi yok, CI tetiklemesi yok.**
 
 ## Alternatif çalışma ortamı
 
 Desktop Commander erişimi kota nedeniyle kullanılamadığında ücretsiz CPU kotası dahilinde **Google Colab** veya **Kaggle Notebook** kullanılabilir. Bu iki ortam, kaynak kodu doğrudan GitHub'dan indirir ve tam checkout içinde bağımsız Python/dbt-kaynak doğrulaması yapabilir. Kullanıcı bu ortamlardan birinde notebook'u çalıştırmalıdır; ChatGPT bu oturumdan ücretsiz Colab/Kaggle kernel'ini doğrudan başlatamaz.
 
-**GitHub'dan aç:** [NEXUS offline verification notebook](../notebooks/nexus_football_offline_verification.ipynb)
+**GitHub'dan aç:** [NEXUSENA offline verification notebook](../notebooks/nexusena_football_offline_verification.ipynb)
 
-**Colab GitHub açılışı:** https://colab.research.google.com/github/senanurcetin/football-player-performance-analysis/blob/main/notebooks/nexus_football_offline_verification.ipynb
+**Colab GitHub açılışı:** https://colab.research.google.com/github/senanurcetin/football-player-performance-analysis/blob/main/notebooks/nexusena_football_offline_verification.ipynb
 
 **Kaggle:** Notebook'u içe aktar, **Internet = On**, CPU seç; ardından hücreleri sırayla çalıştır. Kaggle'ın kendine ait çalışma süresi kotası ve İnternet erişimi kuralları vardır; bunlar Desktop Commander ve GitHub Actions kotasından bağımsızdır.
 
@@ -18,7 +18,7 @@ Desktop Commander erişimi kota nedeniyle kullanılamadığında ücretsiz CPU k
 2. Depodaki `requirements.txt`, `requirements-ml.txt` ile YAML/Jinja doğrulama bağımlılıklarını kur. **Paket kurmak bulut sorgusu çalıştırmaz**.
 3. `scripts/run_offline_verification.py --phases source ml` çalıştır. Kaynak aşaması Python syntax, YAML/Jinja SQL preflight ve doküman bütünlüğü; ML aşaması yeni ve mevcut ML unit dosyaları ile sentetik model smoke testidir.
 4. Bu sonuç **PASS** ise aynı çalıştırıcıyla `--phases full` aşamasında **tüm** `test_*.py` Python testlerini çalıştır. Statik Power BI kaynak testleri bulunabilir; bu aşama Power BI Desktop başlatmaz veya canlı Power BI kabulü sayılmaz.
-5. `nexus_football_ml_verification.json` ve `nexus_football_full_verification.json` çıktısını sakla; her raporda commit SHA, alt komut, çıkış kodu, sınırlı çıktı dökümü, süre ve kesin PASS/FAIL bilgisi vardır. Notebook bunları ZIP olarak verir. FAIL durumunda full aşaması **atlanır**; model yayın veya final CI tetiklenmez.
+5. `nexusena_football_ml_verification.json` ve `nexusena_football_full_verification.json` çıktısını sakla; her raporda commit SHA, alt komut, çıkış kodu, sınırlı çıktı dökümü, süre ve kesin PASS/FAIL bilgisi vardır. Notebook bunları ZIP olarak verir. FAIL durumunda full aşaması **atlanır**; model yayın veya final CI tetiklenmez.
 
 Örnek terminal kullanım:
 
@@ -31,7 +31,7 @@ python scripts/run_offline_verification.py --phases full \
 
 ### Kaggle CPU'da kesin sürümle doğrulama — 19 Ekim eklemesi
 
-**Kaggle çalıştırma adımları:** Kaggle → Code → New Notebook → File → Import Notebook; GitHub'dan `notebooks/nexus_football_offline_verification.ipynb` dosyasını import et. Settings bölümünde **Internet → On** ve **Accelerator → None (CPU)** seç. `Run All` (veya `Save Version → Save & Run All`) ile yürüt. Test kanıtı `/kaggle/working/nexus_football_verification_reports.zip` içinde oluşur; notebook çıktısından indirilebilir. GitHub'daki `main` üzerinden *aynı notebook* seçildiğinde de aynı adımlar geçerlidir.
+**Kaggle çalıştırma adımları:** Kaggle → Code → New Notebook → File → Import Notebook; GitHub'dan `notebooks/nexusena_football_offline_verification.ipynb` dosyasını import et. Settings bölümünde **Internet → On** ve **Accelerator → None (CPU)** seç. `Run All` (veya `Save Version → Save & Run All`) ile yürüt. Test kanıtı `/kaggle/working/nexusena_football_verification_reports.zip` içinde oluşur; notebook çıktısından indirilebilir. GitHub'daki `main` üzerinden *aynı notebook* seçildiğinde de aynı adımlar geçerlidir.
 
 Güvenilir sonuç şartı: notebook önce tam 40 karakterli Git SHA'yı okur ve hem `source ml` hem `full` raporlarına `--expected-commit` verir. Çalıştırıcı SHA'yı okuyamaz, Git komutu başarısız olur veya SHA aşamalar arasında değişirse **genel sonuç FAIL** olmalıdır. Salt test komutlarının sıfır çıkış kodu vermesi yeterli değildir.
 

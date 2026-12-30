@@ -7,7 +7,7 @@
 - All original PBIR report pages, relationships and DAX expressions, plus **12 new query-bound analytic visuals and three page headings** on previously empty Segmentation, Club/League and Transfer Success pages.
 - A parallel semantic model in which **33 external BigQuery M partitions** are replaced by small, deterministic inline Power Query `#table` data fixtures.
 - All 13 page names include a clear `[DEMO]` label, and Home states that the values are synthetic.
-- A blue/navy NEXUS home design. No credentials or Google Cloud account are needed to evaluate inline sample tables.
+- A blue/navy NEXUSENA home design. No credentials or Google Cloud account are needed to evaluate inline sample tables.
 
 ## Repeatable source checks
 

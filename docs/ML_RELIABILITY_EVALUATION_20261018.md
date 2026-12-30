@@ -2,7 +2,7 @@
 
 > **Status reconciled 19 October 2026:** The full combined Python suite (**243/243**) and ML-specific tests (**47/47**) passed in a genuine Windows checkout; the offline dbt source parse also passed. Earlier statements below about tests not yet run refer to their **original development date**. **No real BigQuery feature rows or corrected empirical historical ML scores were evaluated.** See [executed source evidence](SENTINELX_OFFLINE_VERIFICATION_20261019.md) and [current gates](PROJECT_STATUS.md).
 
-**Scope:** new reproducible, local statistical evidence in the established NEXUS player-valuation pipeline. This implementation does **not** retrieve Kaggle data, refresh BigQuery marts, retrain the production model during source review, alter the production Power BI report, or establish updated model performance claims.
+**Scope:** new reproducible, local statistical evidence in the established NEXUSENA player-valuation pipeline. This implementation does **not** retrieve Kaggle data, refresh BigQuery marts, retrain the production model during source review, alter the production Power BI report, or establish updated model performance claims.
 
 ## Components
 

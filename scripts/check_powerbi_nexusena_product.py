@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""CI-free, source-only product audit for NEXUS Football Power BI PBIR.
+"""CI-free, source-only product audit for NEXUSENA Football Power BI PBIR.
 
 Does not open Power BI Desktop, execute DAX/Power Query, or verify BigQuery data.
 """
@@ -14,7 +14,7 @@ EDITIONS = ("workspace", "offline-demo")
 HOME = "5cb4db7e746975558322"
 CLOSING = "c83db10673c28e3346ae"
 DETAIL_PAGES = ("91edaa93bbbdbbc8e854", "MLPlayerDetail")
-THEME = "NEXUSMidnight-20261016-v3.json"
+THEME = "NEXUSENAMidnight-20261016-v3.json"
 LEGACY = {
     "#285D3D", "#2E6B45", "#119A91", "#F6FBF5", "#8BC99A",
     "#6FA56D", "#20323F", "#536A60", "#E6F2E8", "#0F4B3B",
@@ -62,16 +62,16 @@ def audit(root: Path) -> dict:
             issues.append(f"{edition}: Home/Closing product tab titles do not match {titles}")
         custom = report.get("themeCollection", {}).get("customTheme", {}).get("name")
         if custom != THEME:
-            issues.append(f"{edition}: NEXUS theme not registered (found {custom!r})")
+            issues.append(f"{edition}: NEXUSENA theme not registered (found {custom!r})")
         theme_resource = (
             project / "Report" / "StaticResources" / "RegisteredResources" / THEME
         )
         if not theme_resource.is_file():
-            issues.append(f"{edition}: registered NEXUS theme file missing")
+            issues.append(f"{edition}: registered NEXUSENA theme file missing")
         registry = next((pkg.get("items", []) for pkg in report.get("resourcePackages", [])
                          if pkg.get("name") == "RegisteredResources"), [])
         if {"name": THEME, "path": THEME, "type": "CustomTheme"} not in registry:
-            issues.append(f"{edition}: NEXUS V3 theme is not present in RegisteredResources manifest")
+            issues.append(f"{edition}: NEXUSENA V3 theme is not present in RegisteredResources manifest")
         audit_card_path = definition / "pages" / HOME / "visuals" / "fa9241e97af65797688c" / "visual.json"
         try:
             audit_card = load(audit_card_path)

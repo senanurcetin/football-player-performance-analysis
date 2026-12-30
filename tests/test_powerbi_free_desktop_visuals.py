@@ -10,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-# Power BI first-party visual types currently used by NEXUS Football.
+# Power BI first-party visual types currently used by NEXUSENA Football.
 NATIVE = {
     "actionButton", "advancedSlicerVisual", "card", "clusteredBarChart",
     "clusteredColumnChart", "donutChart", "image", "lineStackedColumnComboChart",

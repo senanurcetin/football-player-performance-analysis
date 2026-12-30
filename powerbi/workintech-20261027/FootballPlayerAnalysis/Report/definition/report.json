@@ -11,7 +11,7 @@
       "type": "SharedResources"
     },
     "customTheme": {
-      "name": "NEXUSMidnight-20261016-v3.json",
+      "name": "NEXUSENAMidnight-20261016-v3.json",
       "reportVersionAtImport": {
         "visual": "2.5.0",
         "report": "3.1.0",
@@ -54,13 +54,13 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "NEXUS_Official_Transparent_Logo.png",
-          "path": "NEXUS_Official_Transparent_Logo.png",
+          "name": "NEXUSENA_Official_Transparent_Logo.png",
+          "path": "NEXUSENA_Official_Transparent_Logo.png",
           "type": "Image"
         },
         {
-          "name": "NEXUSMidnight-20261016-v3.json",
-          "path": "NEXUSMidnight-20261016-v3.json",
+          "name": "NEXUSENAMidnight-20261016-v3.json",
+          "path": "NEXUSENAMidnight-20261016-v3.json",
           "type": "CustomTheme"
         }
       ]

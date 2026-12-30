@@ -105,7 +105,7 @@ class DesktopFeedbackSourceContract(unittest.TestCase):
         for edition in EDITIONS:
             resource = (ROOT / "powerbi" / edition / "FootballPlayerAnalysis" /
                         "Report" / "StaticResources" / "RegisteredResources" /
-                        "NEXUSMidnight-20261012-v2.json")
+                        "NEXUSENAMidnight-20261012-v2.json")
             self.assertEqual(json.loads(resource.read_text(encoding="utf-8"))["dataColors"],
                              expected)
         demo_page = ROOT / "powerbi" / "offline-demo" / "FootballPlayerAnalysis" / "Report" / "definition" / "pages" / ANALYTIC[0]

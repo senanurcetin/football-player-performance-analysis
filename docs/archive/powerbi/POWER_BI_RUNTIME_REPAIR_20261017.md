@@ -22,11 +22,11 @@ The report's slicer, donut, prediction records and detail visuals now bind direc
 
 ## Visual adjustments
 
-- Removed all `#6FA56D` and `#C8F5C0` residual green colors from the report visuals, replacing them with NEXUS blue and a neutral cool secondary tone. This includes ML Model Reliability cards, slicers and subtitle.
+- Removed all `#6FA56D` and `#C8F5C0` residual green colors from the report visuals, replacing them with NEXUSENA blue and a neutral cool secondary tone. This includes ML Model Reliability cards, slicers and subtitle.
 - Enlarged high-level section-title and footer text containers, retracted section baselines from adjacent visual surfaces, and improved the Player Performance left-panel heading bounds.
 - Expanded header title containers where safe inside their existing header bands. Reduced text size in the cramped Interpretation Protocol panel.
 - Updated numeric format of `Scored Player Count` and related player-count measures to plain `#,0`; the narrow KPI no longer appends the long word `players` after its value.
-- Preserved the 13-page report structure, native visual types, original registered NEXUS branding and actual data/model partitions; internal offline QA remains synthetic and never a source for portfolio screenshots.
+- Preserved the 13-page report structure, native visual types, original registered NEXUSENA branding and actual data/model partitions; internal offline QA remains synthetic and never a source for portfolio screenshots.
 
 ## Limitations and final gates
 

@@ -16,7 +16,7 @@ CHECKS = (
     ("demo_source", ("scripts/check_powerbi_offline_demo.py",)),
     ("visual_bindings", ("scripts/audit_powerbi_visuals.py",)),
     ("visual_layout", ("scripts/audit_powerbi_layout.py",)),
-    ("nexus_product", ("scripts/check_powerbi_nexus_product.py",)),
+    ("nexusena_product", ("scripts/check_powerbi_nexusena_product.py",)),
     ("unit_tests", ("-m", "unittest", "discover", "-s", "tests", "-p", "test_powerbi_*.py")),
 )
 

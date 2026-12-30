@@ -1,4 +1,4 @@
-# NEXUS Football — Transfer page English & Midnight V3 refinement
+# NEXUSENA Football — Transfer page English & Midnight V3 refinement
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -7,7 +7,7 @@
 
 ## Why this change is necessary
 
-The owner's real Power BI Desktop screenshots showed a pale filter rail and KPI cards inconsistent with the NEXUS Midnight canvas, crowded fee values, and Turkish data labels in the "Value Direction" legend despite an English report design.
+The owner's real Power BI Desktop screenshots showed a pale filter rail and KPI cards inconsistent with the NEXUSENA Midnight canvas, crowded fee values, and Turkish data labels in the "Value Direction" legend despite an English report design.
 
 ### Authenticated production warehouse evidence
 

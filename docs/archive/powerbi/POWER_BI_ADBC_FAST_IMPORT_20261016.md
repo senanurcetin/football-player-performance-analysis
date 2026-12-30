@@ -44,7 +44,7 @@ This result proves *actual Desktop import and basic semantic DAX readiness of th
 ## New production-source configuration
 
 The same **proven** model-pruning and ADBC v2 configuration is applied to both source editions:
-- Production: `powerbi/workspace/FootballPlayerAnalysis` — 31 real BigQuery Import partitions, 13 report pages, all original official NEXUS artwork and business metrics.
+- Production: `powerbi/workspace/FootballPlayerAnalysis` — 31 real BigQuery Import partitions, 13 report pages, all original official NEXUSENA artwork and business metrics.
 - Internal synthetic fixture: `powerbi/offline-demo/FootballPlayerAnalysis` — corresponding model pruning, still **internal-only synthetic QA**, never described as real results.
 
 Reproducible builder:

@@ -1,4 +1,4 @@
-"""Source-only navigation and logo-clearance checks for the NEXUS Football PBIR report.
+"""Source-only navigation and logo-clearance checks for the NEXUSENA Football PBIR report.
 
 Does not certify Power BI Desktop rendering or screen-reader behavior.
 """
@@ -105,7 +105,7 @@ class NavigationAndHeroTests(unittest.TestCase):
                 (back["position"]["x"], back["position"]["y"],
                  back["position"]["width"], back["position"]["height"]),
                 (1040, 16, 119, 34),
-                "Home control must not cover NEXUS logo or editorial masthead",
+                "Home control must not cover NEXUSENA logo or editorial masthead",
             )
             self.assertLessEqual(
                 back["position"]["x"] + back["position"]["width"], 1280)

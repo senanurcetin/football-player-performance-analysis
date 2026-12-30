@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — Workintech recovery and visual evidence (27 October 2026)
+# NEXUSENA Football Intelligence — Workintech recovery and visual evidence (27 October 2026)
 
 **POST-CAPTURE SOURCE FIX (27 October, 22:38 local):** The authentic Desktop screenshots are from earlier that day and remain unchanged. Four Power BI visual definitions were corrected without new captures: the fee-premium chart no longer divides percentage axis and labels by one million (1000000D); two currency tooltips now use the properly million-scaled custom format (two commas before M), rather than a literal M suffix; and the main quality donut renders percentages only while the legend retains category names. Five targeted regression tests pass. **Live post-fix Desktop rendering has not been observed.** Other label and table overflow, player-detail and 34 extra import issues remain separate.
 
@@ -22,7 +22,7 @@ Local provenance: the recovery folder at C:\ProgramData\SentinelX\workspace\foot
 
 ## Power BI editions
 
-- **User's actual rendered PBIP:** C:\Users\MONSTER\Documents\NEXUS-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip
+- **User's actual rendered PBIP:** C:\Users\MONSTER\Documents\NEXUSENA-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip
 - **Dated repository source:** [Workintech PBIP](../powerbi/workintech-20261027/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip). This is a separate, editable copy without the machine's local cache or credentials.
 - **Earlier report:** [Legacy production-connected PBIP](../powerbi/workspace/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip), preserved.
 - **Synthetic regression edition:** [Offline demo](../powerbi/offline-demo/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip), not actual player values.
@@ -33,7 +33,7 @@ The report retains 13 pages and 308 visuals, including 30 analytic charts. Octob
 
 ## Real Power BI Desktop screenshots
 
-![Nine-page current Power BI gallery](assets/screenshots/NEXUS_Football_Page_Gallery.png)
+![Nine-page current Power BI gallery](assets/screenshots/NEXUSENA_Football_Page_Gallery.png)
 
 [Full-resolution screenshots, technical captures and SHA-256 manifest](assets/screenshots/README.md)
 

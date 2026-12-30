@@ -1,7 +1,7 @@
 {
   "captured": "2026-10-27",
   "source_commit_at_capture": null,
-  "source_pbip": "C:\\Users\\MONSTER\\Documents\\NEXUS-Football-PBI\\FootballPlayerAnalysis\\FootballPlayerAnalysis.pbip",
+  "source_pbip": "C:\\Users\\MONSTER\\Documents\\NEXUSENA-Football-PBI\\FootballPlayerAnalysis\\FootballPlayerAnalysis.pbip",
   "kind": "13 unmodified, user-provided Power BI Desktop screenshots; source is Workintech-connected imported report",
   "data_freshness": "Imported public football source snapshot; latest game date 2026-07-06. Screenshots do NOT establish Oct-27 match freshness.",
   "acceptance": "9 main screens rendered; 2 detail screens show no selected player; 2 tooltip renders; pending visual defect list and owner acceptance.",

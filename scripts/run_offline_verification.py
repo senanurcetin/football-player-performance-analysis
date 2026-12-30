@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline verification of the NEXUS Football research repository.
+"""Offline verification of the NEXUSENA Football research repository.
 
 Intentionally never accesses BigQuery, publishes artifacts or triggers CI.
 Results are evidence for this commit only; a PASS is not production approval.

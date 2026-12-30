@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — Production Architecture Rebuild
+# NEXUSENA Football Intelligence — Production Architecture Rebuild
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -17,8 +17,8 @@ The `powerbi/offline-demo/` edition remains an **internal, non-publishable fixtu
 
 ## Brand, typography and layout system
 
-- Shell: original NEXUS navy `#091E33` and dark cover `#071829`; retained official original wordmark resources and editorial signature.
-- Dominant data accent: `#4EA8FF` NEXUS blue; secondary comparison: `#8F9BFF`; accessible chart copy on white analytical surfaces: `#122942`.
+- Shell: original NEXUSENA navy `#091E33` and dark cover `#071829`; retained official original wordmark resources and editorial signature.
+- Dominant data accent: `#4EA8FF` NEXUSENA blue; secondary comparison: `#8F9BFF`; accessible chart copy on white analytical surfaces: `#122942`.
 - 1280×720 native editable report canvas; fixed left navigation and original BigQuery-bound filters, active state, footer and drillthrough remain intact.
 - No faux real-time figures, fictitious trend values, floating giant logo replacements or generic repeated equal-weight cards.
 - Visual hierarchy now follows **question → primary signal → contextual evidence → source/sample cautions**. Source-only checks cannot certify the actual rendered look.
@@ -37,7 +37,7 @@ All original data visual IDs, native chart types, filter field projections, meas
 
 The prior Valuation sidebar contained **six older paragraphs**, including ungrounded statements about which position carries the highest market value, unsupported claims that the model 'correctly captures' a finding, and misleading confidence-language. Those paragraphs were completely removed in both source editions. The replacement is a restrained interpretation protocol emphasizing prior/predicted comparison, quality labels, lower/upper range and model evaluation.
 
-The technical phrase 'BIGQUERY CONNECTION REQUIRED' on the production Home was replaced with the quieter editorial copy 'NEXUS / EVIDENCE-LED FOOTBALL ANALYTICS'; **the BigQuery connection itself was not changed**.
+The technical phrase 'BIGQUERY CONNECTION REQUIRED' on the production Home was replaced with the quieter editorial copy 'NEXUSENA / EVIDENCE-LED FOOTBALL ANALYTICS'; **the BigQuery connection itself was not changed**.
 
 ## Engineering checks
 

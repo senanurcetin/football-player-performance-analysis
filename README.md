@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence
+# NEXUSENA Football Intelligence
 
 > **Technical review first · 2 November 2026:** [Architecture and upstream attribution](docs/ARCHITECTURE.md) · [current status](docs/PROJECT_STATUS.md) · [data quality](docs/DATA_QUALITY.md) · [market-value evaluation](docs/ML_VALIDATION_HARDENING_20261018.md) · [Power BI screenshot provenance](docs/assets/screenshots/README.md) · [reproduction](#reproduction). Review the **collaborative Workintech foundation** separately from later extensions and owner changes.
 >
@@ -22,7 +22,7 @@ An end-to-end **historical football analytics** project connecting BigQuery/dbt 
 
 **[Current verified status](docs/PROJECT_STATUS.md)** · **[34-source PBIP](powerbi/workintech-20261028/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip)** · **[Docs](docs/README.md)** · **[27 October genuine screenshots](docs/assets/screenshots/README.md)** · **[Local cutover and rollback](docs/WORKINTECH_PRODUCTION_PROMOTION_20261028.md)**
 
-![Nine genuine Power BI report pages captured 27 October 2026](docs/assets/screenshots/NEXUS_Football_Page_Gallery.png)
+![Nine genuine Power BI report pages captured 27 October 2026](docs/assets/screenshots/NEXUSENA_Football_Page_Gallery.png)
 
 ## Project origin — Workintech team project
 
@@ -38,7 +38,7 @@ Attribution and historical model provenance are established by the repository's 
 | Football analytics | Player performance, positional cohorts, club/league comparisons, transfer-value and 365-day observed outcomes |
 | Machine learning | Player market-value estimation with time-aware features and a previous-value persistence benchmark |
 | Interactive BI | 9 presentation pages, 2 hidden drillthrough detail pages, 2 tooltip pages in editable PBIP/PBIR format |
-| Presentation | NEXUS midnight/navy design, cyan and lavender accents; verifiable real Desktop PNGs |
+| Presentation | NEXUSENA midnight/navy design, cyan and lavender accents; verifiable real Desktop PNGs |
 
 The repository extends earlier collaborative work; project contributions and historical authorship must be read from upstream and current Git commit history. The football dataset remains subject to the [source data license and terms](https://www.kaggle.com/datasets/davidcariboo/player-scores).
 
@@ -178,9 +178,9 @@ Diagnostic Power BI caches and temporary local scripts are excluded from source 
 
 ## Advanced analytics project status
 
-- [x] Editable NEXUS production PBIP and separate synthetic test edition retained.
+- [x] Editable NEXUSENA production PBIP and separate synthetic test edition retained.
 - [x] 13 genuine report-area PNG captures, including nine fully rendered presentation views.
-- [x] Nine NEXUS-framed portfolio images and a consolidated gallery.
+- [x] Nine NEXUSENA-framed portfolio images and a consolidated gallery.
 - [x] Real-capture provenance, hashes and automated screenshot integrity checks.
 - [x] Owner confirmed the tested 34-source Desktop report worked; its source was reversibly promoted and checked.
 - [x] Advanced data-engineering, historical analytics, model-development and Power BI reporting components implemented and documented.

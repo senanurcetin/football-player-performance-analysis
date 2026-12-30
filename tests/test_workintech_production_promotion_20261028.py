@@ -1,4 +1,4 @@
-"""Post-cutover filesystem integrity checks for the owner-accepted NEXUS Football Desktop PBIP.
+"""Post-cutover filesystem integrity checks for the owner-accepted NEXUSENA Football Desktop PBIP.
 
 No Power BI launch, refresh or screenshot capture. The Windows-specific tests
 skip outside the authorized user's Desktop workstation.
@@ -9,7 +9,7 @@ import unittest
 
 REPO=Path(__file__).resolve().parents[1]
 QA=Path(r"C:\ProgramData\SentinelX\workspace\football-recovery-20261027\powerbi-full-dedup-qa-20261028\FootballPlayerAnalysis")
-ACTIVE=Path(r"C:\Users\MONSTER\Documents\NEXUS-Football-PBI\FootballPlayerAnalysis")
+ACTIVE=Path(r"C:\Users\MONSTER\Documents\NEXUSENA-Football-PBI\FootballPlayerAnalysis")
 AUDIT=Path(r"C:\ProgramData\SentinelX\workspace\football-recovery-20261027\workintech_pbip_production_promotion_20261028.json")
 VERSION=REPO/"powerbi/workintech-20261028/FootballPlayerAnalysis"
 

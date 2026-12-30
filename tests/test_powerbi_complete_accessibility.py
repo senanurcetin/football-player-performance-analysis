@@ -1,4 +1,4 @@
-"""Accessibility contract for all native NEXUS Power BI query-bound visuals.
+"""Accessibility contract for all native NEXUSENA Power BI query-bound visuals.
 
 Static PBIR validation, not proof that Power BI Desktop screen readers work.
 """

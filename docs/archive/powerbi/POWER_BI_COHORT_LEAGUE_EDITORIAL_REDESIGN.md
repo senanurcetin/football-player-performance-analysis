@@ -49,7 +49,7 @@ The mandatory offline synthetic-data disclosure remains on the original demo pag
 2. Compare actual player/club name lengths and axis tick formats; inspect club Win Rate as **0–100%** after the existing production `/100` model import conversion.
 3. Validate that the large ranked bar shows useful Top-N without a horizontal scrollbar or ambiguous order. Filter states, blank categories, hover and left-navigation must be exercised in Desktop.
 4. Check that competition match counts are **not misrepresented** as the denominator of the displayed club-rate calculation.
-5. Verify the registered NEXUS logo renders cleanly, new editorial labels do not collide with the synthetic-source notice, and the content clears the footer.
+5. Verify the registered NEXUSENA logo renders cleanly, new editorial labels do not collide with the synthetic-source notice, and the content clears the footer.
 6. Obtain actual before/after screenshots and user review before accepting the visual language or repeating it on the other report pages.
 
 **Scope limitation:** These two pages now have different source geometry and hierarchies, but this does **not** certify an elite final visual result. Power BI Desktop, BigQuery refresh, production period/source freshness, screenshots and all remaining pages still require separate acceptance. CircleCI remains opt-in and final-stage only.

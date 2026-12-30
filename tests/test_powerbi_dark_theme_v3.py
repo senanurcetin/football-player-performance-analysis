@@ -1,4 +1,4 @@
-"""NEXUS v3 theme source checks; not a Power BI Desktop render test."""
+"""NEXUSENA v3 theme source checks; not a Power BI Desktop render test."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ REPORTS = [
     ROOT / "powerbi" / edition / "FootballPlayerAnalysis" / "Report"
     for edition in ("workspace", "offline-demo")
 ]
-THEME = "NEXUSMidnight-20261016-v3.json"
+THEME = "NEXUSENAMidnight-20261016-v3.json"
 INK = "#ECF4FF"
 SURFACE = "#10283F"
 BORDER = "#294761"
@@ -35,7 +35,7 @@ def contrast(a: str, b: str) -> float:
     return (lighter + 0.05) / (darker + 0.05)
 
 
-class NexusMidnightV3Tests(unittest.TestCase):
+class NexusenaMidnightV3Tests(unittest.TestCase):
     def test_production_and_fixture_share_exact_theme(self) -> None:
         payloads = [
             json.loads((report / "StaticResources" / "RegisteredResources" / THEME).read_text())

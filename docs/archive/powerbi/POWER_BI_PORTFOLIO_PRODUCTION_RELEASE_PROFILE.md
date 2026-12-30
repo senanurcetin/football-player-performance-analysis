@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — Portfolio Production Release Profile
+# NEXUSENA Football Intelligence — Portfolio Production Release Profile
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -15,7 +15,7 @@
 
 ## Official identity (new Drive assets)
 
-Approved brand: **NEXUS 2.0**, Google Drive `Logo/NEXUS_Identity_2_0`. Primary wordmark: `NEXUS_Official_Transparent_Logo.png`, transparent RGBA **1200 × 360**, **25,171 bytes**, Git blob `6faaa1ec7fd4a849c3cffe3fa424f3aba9fe9ab6`. The asset is registered in the PBIR resource manifest, not linked to a temporary Drive URL. Existing original resources are preserved for traceability.
+Approved brand: **NEXUSENA 2.0**, Google Drive `Logo/NEXUSENA_Identity_2_0`. Primary wordmark: `NEXUSENA_Official_Transparent_Logo.png`, transparent RGBA **1200 × 360**, **25,607 bytes**, Git blob `a2b9973651c62d7c8da4f3171cb909c31a591094`. The asset is registered in the PBIR resource manifest, not linked to a temporary Drive URL.
 
 Palette: ink `#0B0F19`, navy `#061524`, cyan `#00E0FF`, electric blue `#4EA8FF`, lavender `#8F9BFF`, violet `#6E55C6`, neutral silver `#B9C5CE`. Accent usage is selective: blue for primary data, lavender for comparisons, violet for modeled estimates, muted neutral for context, and warning hues only for material problems.
 

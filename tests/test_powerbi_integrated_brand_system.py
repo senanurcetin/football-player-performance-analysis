@@ -1,4 +1,4 @@
-"""Source contracts for restrained NEXUS brand signatures in native PBIR.
+"""Source contracts for restrained NEXUSENA brand signatures in native PBIR.
 
 These inspect editable Power BI sources, not a claimed Desktop render.
 """
@@ -30,7 +30,7 @@ def folder(edition,page):
 def read(edition,page,visual):
     return json.loads((folder(edition,page)/visual/"visual.json").read_text(encoding="utf-8-sig"))
 def id_for(page,role):
-    return hashlib.sha1(f"NEXUS|brand|{page}|{role}".encode()).hexdigest()[:20]
+    return hashlib.sha1(f"NEXUSENA|brand|{page}|{role}".encode()).hexdigest()[:20]
 def pos(j):
     p=j["position"];return p["x"],p["y"],p["width"],p["height"]
 def overlaps(a,b):
@@ -47,7 +47,7 @@ class IntegratedBrandVisualTests(unittest.TestCase):
                     brand=read(edition,page,logo)
                     self.assertEqual(pos(brand),expected)
                     res=brand["visual"]["objects"]["general"][0]["properties"]["imageUrl"]["expr"]["ResourcePackageItem"]
-                    self.assertEqual(res["ItemName"],"NEXUS_Official_Transparent_Logo.png")
+                    self.assertEqual(res["ItemName"],"NEXUSENA_Official_Transparent_Logo.png")
                     self.assertAlmostEqual(expected[2]/expected[3],1200/360,delta=0.025)
                     surface=read(edition,page,id_for(page,"signature-surface"))
                     self.assertEqual(surface["visual"]["visualType"],"shape")

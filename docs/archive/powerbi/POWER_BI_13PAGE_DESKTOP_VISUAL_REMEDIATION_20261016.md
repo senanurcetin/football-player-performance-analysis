@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — 13-page Desktop design remediation
+# NEXUSENA Football Intelligence — 13-page Desktop design remediation
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -27,7 +27,7 @@ The historical BigQuery Import now loads through ADBC v2 (previous PR #75); scre
 
 ### Accessible palette
 
-Native table rows `#10283F` and `#193650` with light ink `#EFF7FF`; white `#FFFFFF` table column headers on `#122942`/`#173451` or `#10283F`. This fixes the actual white-on-pale washed-out screenshots while retaining the NEXUS navy/cyan identity. Fixed standard title and legend contrast, rail fill, native cards and slicers across both PBIR editions; preserved the authorized original transparent NEXUS logo unchanged.
+Native table rows `#10283F` and `#193650` with light ink `#EFF7FF`; white `#FFFFFF` table column headers on `#122942`/`#173451` or `#10283F`. This fixes the actual white-on-pale washed-out screenshots while retaining the NEXUSENA navy/cyan identity. Fixed standard title and legend contrast, rail fill, native cards and slicers across both PBIR editions; preserved the authorized original transparent NEXUSENA logo unchanged.
 
 ### Genuine source values and derived labels
 
