@@ -4,6 +4,7 @@ Checks PBIR source only. It does NOT assert that Desktop has rerendered the
 report; old PNGs remain faithful records of the previous format defects.
 """
 import json
+import re
 from pathlib import Path
 import unittest
 
@@ -42,9 +43,26 @@ class TestPowerBIFixedFormats(unittest.TestCase):
                 p=VISUALS/page/"visuals"/visual/"visual.json"
                 d=json.loads(p.read_text("utf8"))
                 projections=d["visual"]["query"]["queryState"]["Values"]["projections"]
-                self.assertEqual(projections[0]["format"],'€0.0,,"M"')
+                self.assertEqual(projections[0]["format"],'€0,,.0"M"')
                 self.assertIn("Average ",projections[0]["queryRef"])
                 self.assertNotEqual(projections[0]["format"],"€0.0M")
+
+    def test_scaling_commas_stand_before_the_decimal_point(self):
+        """Commas scale by a thousand only directly before the decimal point.
+
+        After it Power BI prints them as text: €0.0,,"M" showed €739836,0,,M.
+        """
+        misplaced=re.compile(r"\.[0#]+,")
+        for edition in ("workintech-20261027","workintech-20261028"):
+            pages=ROOT/"powerbi"/edition/"FootballPlayerAnalysis"/"Report"/"definition"/"pages"
+            files=list(pages.rglob("visual.json"))
+            self.assertTrue(files)
+            for p in files:
+                state=json.loads(p.read_text("utf8")).get("visual",{}).get("query",{}).get("queryState",{})
+                for role in state.values():
+                    for projection in role.get("projections",[]):
+                        with self.subTest(edition=edition,visual=p.parent.name):
+                            self.assertNotRegex(projection.get("format") or "",misplaced)
 
     def test_donut_category_name_is_kept_in_legend(self):
         p=VISUALS/"1f4c5c8000149b2e2be8"/"visuals"/"3ccd5a45594119af9bb7"/"visual.json"

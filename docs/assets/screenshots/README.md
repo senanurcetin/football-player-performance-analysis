@@ -27,8 +27,8 @@ The portfolio and production PNGs are byte-identical for the nine main pages; no
 
 - [10 — Player Transfer Detail](production/10_transfer_detail.png). Opened without selecting a player: the empty cards are a legitimate contextual state, not a successful selected-player drillthrough test.
 - [11 — Player Market Value Prediction Detail](production/11_prediction_detail.png). Also captured in the unselected-player state.
-- [12 — Transfer / fee vs value tooltip](internal/12_tooltip_transfer.png). Small hidden tooltip; currency display-format anomaly remains.
-- [13 — Model / player valuation tooltip](internal/13_tooltip_prediction.png). Small hidden tooltip; currency display-format anomaly remains.
+- [12 — Transfer / fee vs value tooltip](internal/12_tooltip_transfer.png). Small hidden tooltip; the image still shows the old currency format.
+- [13 — Model / player valuation tooltip](internal/13_tooltip_prediction.png). Small hidden tooltip; the image still shows the old currency format.
 
 ## Provenance, checks and limitations
 
@@ -40,4 +40,4 @@ The portfolio and production PNGs are byte-identical for the nine main pages; no
 - The earlier 17 October screenshots were backed up outside the source tree in the local recovery folder. Git history also retains previous versions.
 - These images show real imported Power BI Desktop data. They do **not** establish up-to-the-minute event freshness, the correctness of every KPI, selected-player navigation, Service scheduled refresh, or final external-publication approval.
 
-**Visible known issues on 30 December:** unscaled currency in both tooltips, truncated table and donut-legend text, a small white text box on the closing page, and unselected-player placeholders. The incorrect M% scale on page 06, seen on 27 October, no longer appears. See the [27 October execution and release record](../../WORKINTECH_STATUS_AND_VISUAL_RELEASE_20261027.md) for the history.
+**Visible known issues on 30 December:** unscaled currency in both tooltips (the format was corrected in the source after the export and has not been checked in Power BI Desktop yet), truncated table and donut-legend text, a small white text box on the closing page, and unselected-player placeholders. The incorrect M% scale on page 06, seen on 27 October, no longer appears. See the [27 October execution and release record](../../WORKINTECH_STATUS_AND_VISUAL_RELEASE_20261027.md) for the history.

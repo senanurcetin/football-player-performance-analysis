@@ -10,7 +10,7 @@
 | BigQuery and dbt | Owner-authorized **46/46 dbt models** and **243/243 dbt tests** | Future warehouse refresh and monitoring are separate |
 | Governed Power BI physical contract | **31/31** checked tables (22 mart + 9 ML) | Three additional unique Power BI imports not covered by this contract |
 | Desktop semantic model | Owner reported the tested model worked; **34 BigQuery imports, 85 relationships (87 before two duplicates were removed on 30 December), 13 pages and 308 visuals**; full rollback retained | Independent post-cutover Desktop/TOM evaluation not run by assistant |
-| Structural and visual evidence | 243/243 explicit PBIR field references valid; 13 Desktop page images hash-verified | PNGs exported **30 December**; tooltip currency format still open |
+| Structural and visual evidence | 243/243 explicit PBIR field references valid; 13 Desktop page images hash-verified | PNGs exported **30 December**; tooltip currency format corrected in source, not yet checked in Desktop |
 | ML | Historical time-split methodology, baseline/interval and leakage-control framework | Revised real-data temporal holdout has not been independently verified |
 | Reproducibility and distribution | Versioned editable PBIP source in Git; existing Desktop path preserved and full rollback available | Hosted Power BI Service and commercial deployment are outside the intended scope |
 

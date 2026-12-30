@@ -7,7 +7,7 @@
   "acceptance": "9 main pages rendered; 2 detail pages show no selected player; 2 tooltip renders; owner acceptance pending.",
   "screen_issue_notes": [
     "Fee premium chart on 06 now renders real percentages; the M% axis defect of the 27 October captures is gone.",
-    "Both tooltips still show unscaled currency (for example a value followed by \",,M\"): display-format defect still open.",
+    "Both tooltips still show unscaled currency (for example a value followed by \",,M\"): display-format defect. The source format was corrected after this export; not yet checked in Power BI Desktop.",
     "Model evaluation and player tables have horizontal scrolling/truncated columns; monitor accessibility.",
     "Detail pages have unselected-player empty cards; show as state evidence, not verified selected-player drillthrough.",
     "Closing page shows a small white text box in the bottom right corner; it is part of the report and was also visible on 27 October."
