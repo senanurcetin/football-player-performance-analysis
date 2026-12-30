@@ -19,9 +19,9 @@ ITEMS={
  "Report/definition/pages/292e3d92e92693c05047/visuals/0839d8ed3d7479a01f32/visual.json":
   ('percent_axis','1000000D','1D',2),
  "Report/definition/pages/tooltip_transfer_p011/visuals/tt011_stats_0001/visual.json":
-  ('tooltip_money','€0.0M','€0.0,,"M"',1),
+  ('tooltip_money','€0.0M','€0,,.0"M"',1),
  "Report/definition/pages/tooltip_pred_p012/visuals/tt012_stats_0001/visual.json":
-  ('tooltip_money','€0.0M','€0.0,,"M"',1),
+  ('tooltip_money','€0.0M','€0,,.0"M"',1),
  "Report/definition/pages/1f4c5c8000149b2e2be8/visuals/3ccd5a45594119af9bb7/visual.json":
   ('donut_label',"'Category, percent of total'","'Percent of total'",1),
 }
