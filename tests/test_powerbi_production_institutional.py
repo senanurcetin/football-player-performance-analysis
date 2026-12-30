@@ -84,7 +84,7 @@ def collides(a,b):
     return max(x,xx)<min(x+w,xx+ww) and max(y,yy)<min(y+h,yy+hh)
 def literal(x):return x["expr"]["Literal"]["Value"]
 def uid(page,name):
-    return hashlib.sha1(f"NEXUSENA|institutional|{page}|{name}".encode()).hexdigest()[:20]
+    return hashlib.sha1(f"NEXUS|institutional|{page}|{name}".encode()).hexdigest()[:20]
 
 class ProductionInstitutionalContracts(unittest.TestCase):
     def test_visuals_are_recomposed_with_data_bindings_and_no_data_collisions(self):

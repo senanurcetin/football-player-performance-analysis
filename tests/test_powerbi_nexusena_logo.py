@@ -11,11 +11,8 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-IMAGE = "nexusena-brand-original-20261013.png"
-CROPPED = "nexusena-wordmark-crop.svg"
 OFFICIAL = "NEXUSENA_Official_Transparent_Logo.png"
 OFFICIAL_GIT_BLOB = "a2b9973651c62d7c8da4f3171cb909c31a591094"
-ORIGINAL_BLOB = "e8a72df6f117ef1cbcc0002e28395b50cc752c74"
 PAGES = (
     "5cb4db7e746975558322",  # Home
     "d2bc1e6a078c5c5b125c",  # Performance
@@ -47,18 +44,6 @@ def git_blob_sha(blob: bytes) -> str:
 
 class NexusenaLogoSourceContract(unittest.TestCase):
     def test_exact_canonical_brand_asset_in_both_source_editions(self):
-        payloads = []
-        for edition in ("workspace", "offline-demo"):
-            report = ROOT / "powerbi" / edition / "FootballPlayerAnalysis" / "Report"
-            payload = (report / "StaticResources" / "RegisteredResources" / IMAGE).read_bytes()
-            self.assertEqual(git_blob_sha(payload), ORIGINAL_BLOB)
-            self.assertGreater(len(payload), 50_000)
-            payloads.append(payload)
-            manifest = read_json(report / "definition" / "report.json")
-            registered = next(x for x in manifest["resourcePackages"] if x["name"] == "RegisteredResources")
-            entries = [x for x in registered["items"] if x["name"] == IMAGE]
-            self.assertEqual(entries, [{"name": IMAGE, "path": IMAGE, "type": "Image"}])
-        self.assertEqual(payloads[0], payloads[1])
         approved = []
         for edition in ("workspace", "offline-demo"):
             report = ROOT / "powerbi" / edition / "FootballPlayerAnalysis" / "Report"
@@ -72,18 +57,6 @@ class NexusenaLogoSourceContract(unittest.TestCase):
                           registered["items"])
             approved.append(asset)
         self.assertEqual(approved[0], approved[1])
-        for edition in ("workspace", "offline-demo"):
-            report = ROOT / "powerbi" / edition / "FootballPlayerAnalysis" / "Report"
-            svg = (report / "StaticResources" / "RegisteredResources" / CROPPED).read_text(encoding="utf-8")
-            self.assertIn('viewBox="245 385 535 255"', svg)
-            self.assertIn("data:image/png;base64,", svg)
-            import base64
-            embedded = svg.split("data:image/png;base64,", 1)[1].split('"', 1)[0]
-            self.assertEqual(base64.b64decode(embedded), payloads[0])
-            registry = read_json(report / "definition" / "report.json")
-            items = next(r["items"] for r in registry["resourcePackages"]
-                         if r["name"] == "RegisteredResources")
-            self.assertIn({"name": CROPPED, "path": CROPPED, "type": "Image"}, items)
 
     def test_each_full_size_page_contains_native_registered_logo(self):
         for edition in ("workspace", "offline-demo"):

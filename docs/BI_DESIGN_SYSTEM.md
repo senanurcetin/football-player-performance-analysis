@@ -80,12 +80,8 @@ For page-level delivery progress, check [the all-dashboard development plan](arc
 
 ## Canonical NEXUSENA logo in editable Football Power BI (13 October 2026)
 
-The **original** `nexus-web-v2/public/nexusena-logo-canva.png` has been transferred
-byte-for-byte to the Football repository; its original Git blob SHA is
-`e8a72df6f117ef1cbcc0002e28395b50cc752c74`.
-The destination resource is `Report/StaticResources/RegisteredResources/nexusena-brand-original-20261013.png`,
-registered as an `Image` in **both** production and synthetic report manifests.
-It is not a newly generated or imitation logo.
+The registered brand resource is `NEXUSENA_Official_Transparent_Logo.png`, an
+`Image` in **both** production and synthetic report manifests.
 
 Eleven full-size pages (nine user-visible and two hidden drillthroughs) have
 one NEXUSENA `image` visual each using a PBIR `ResourcePackageItem` expression,
@@ -151,11 +147,7 @@ column clipping remain an independent **HOLD** criterion.
 
 ## NEXUSENA Desktop screenshot corrections — 13 October 2026
 
-For compact page mastheads the registered `nexusena-wordmark-crop.svg` wraps the
-**unmodified, byte-identical canonical PNG** in a centered viewBox crop. This
-removes the oversized circular dark padding from the source artwork; the
-underlying logo pixels are not redrawn. The original square PNG remains on
-Home and Closing as hero artwork and in the resource manifest for provenance.
+Every full-size page uses the registered `NEXUSENA_Official_Transparent_Logo.png`.
 
 The nine analysis/detail pages use `#091E33` canvas, with `#071829` outspace;
 Home/Closing retain `#071829` editorial navy. All 8 theme data colours have
@@ -163,19 +155,15 @@ been aligned with the restrained NEXUSENA blue/cyan/lavender palette. Primary
 Performance KPI cards use navy `#102B47` surfaces, white values and pale labels
 instead of translucent gray/maroon.
 
-**SVG support must be verified with Power BI Desktop.** If it cannot load the
-cropped embedded PNG SVG, restore the original PNG reference rather than
-publishing a missing brand asset. This remains a Desktop acceptance gate.
-
 ## Integrated NEXUSENA signature system (13 October 2026)
 
 The original brand artwork is no longer treated as a floating dashboard decoration. It is now a **small editorial signature**, integrated with native Power BI geometry:
 
-- **Home/Closing:** dark signature plate (#020B16), 3px cyan entry rule, existing official cropped wordmark at original 535:255 proportions (Home 187x89; Closing 185x88), a short hairline divider, restrained overline, and an independent research-context line. The hero text starts after the signature; the mark is no longer a huge standalone element on the right.
+- **Home/Closing:** dark signature plate (#020B16), 3px cyan entry rule, official wordmark (Home 187x89; Closing 185x88), a short hairline divider, restrained overline, and an independent research-context line. The hero text starts after the signature; the mark is no longer a huge standalone element on the right.
 - **Seven analytical pages:** unified 140x67 official wordmark, a near-black support plate and 2px blue vertical separator between the brand signature and page heading.
 - **Two hidden drillthrough pages:** compact 128x61 official wordmark shifted clear of the Back action; original navigation and page context preserved.
 - **Closing research rail:** quiet three-part typographic structure (Performance / Market Evidence / Model Quality), with no fake KPI numbers or decorative dashboard screenshot.
 
-The canonical original PNG and pre-existing cropped SVG remain registered and byte-for-byte unchanged. No substitute logo assets, altered letterforms, new reports, query changes, or false model-performance indicators have been introduced. Both production and offline synthetic PBIR editions retain the same editable native brand elements. Distinct honest synthetic-data disclosures remain intact.
+No substitute logo assets, altered letterforms, new reports, query changes, or false model-performance indicators have been introduced. Both production and offline synthetic PBIR editions retain the same editable native brand elements. Distinct honest synthetic-data disclosures remain intact.
 
 **Acceptance is still separate from source integrity:** verify actual Desktop image crop, letterspacing, colors, clickable links, 100% zoom, screen reader focus and data refresh before release. Hosted CircleCI remains opt-in and deferred until those acceptance checks are complete.

@@ -30,7 +30,7 @@ def folder(edition,page):
 def read(edition,page,visual):
     return json.loads((folder(edition,page)/visual/"visual.json").read_text(encoding="utf-8-sig"))
 def id_for(page,role):
-    return hashlib.sha1(f"NEXUSENA|brand|{page}|{role}".encode()).hexdigest()[:20]
+    return hashlib.sha1(f"NEXUS|brand|{page}|{role}".encode()).hexdigest()[:20]
 def pos(j):
     p=j["position"];return p["x"],p["y"],p["width"],p["height"]
 def overlaps(a,b):

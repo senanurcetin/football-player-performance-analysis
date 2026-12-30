@@ -58,7 +58,7 @@ def intersects(a,b):
     x,y,w,h=coords(a);xx,yy,ww,hh=coords(b)
     return max(x,xx)<min(x+w,xx+ww) and max(y,yy)<min(y+h,yy+hh)
 def vid(page,role):
-    return hashlib.sha1(f"NEXUSENA|editorial|{page}|{role}".encode()).hexdigest()[:20]
+    return hashlib.sha1(f"NEXUS|editorial|{page}|{role}".encode()).hexdigest()[:20]
 def text_of(node):
     return node["visual"]["objects"]["general"][0]["properties"]["paragraphs"][0]["textRuns"][0]["value"]
 def literal(val):
