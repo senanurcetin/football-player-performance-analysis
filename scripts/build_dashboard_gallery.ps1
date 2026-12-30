@@ -55,7 +55,7 @@ try {
  }
  $output=Join-Path $base 'NEXUSENA_Football_Page_Gallery.png'
  $bmp.Save($output,[System.Drawing.Imaging.ImageFormat]::Png)
- Write-Output ('NEXUS_NEW_SCREENSHOT_GALLERY='+$output)
+ Write-Output ('NEXUSENA_NEW_SCREENSHOT_GALLERY='+$output)
  Write-Output ('PNG_RESOLUTION='+$width+'x'+$height)
 } finally {
  $g.Dispose()

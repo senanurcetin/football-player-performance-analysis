@@ -36,7 +36,7 @@ The **34 remaining physical sources** are the 31 verified Workintech table-contr
 - **Isolated complete QA PBIP:** \`C:\ProgramData\SentinelX\workspace\football-recovery-20261027\powerbi-full-dedup-qa-20261028\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip\`
 - **Complete machine-readable change audit:** \`C:\ProgramData\SentinelX\workspace\football-recovery-20261027\powerbi-full-dedup-qa-20261028\full_dedup_static_audit.json\`
 - **Earlier three-table stage:** \`C:\ProgramData\SentinelX\workspace\football-recovery-20261027\powerbi-dedup-pilot-20261027\FootballPlayerAnalysis\`
-- **Unmodified working Desktop PBIP:** \`C:\Users\MONSTER\Documents\NEXUSENA-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip\`
+- **Unmodified working Desktop PBIP:** \`C:\Users\MONSTER\Documents\NEXUS-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip\`
 - **Unmodified versioned source PBIP:** \`powerbi/workintech-20261027/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip\`
 
 **Only three retained metadata files were rewritten in Stage 2:** \`Model/definition/model.tmdl\`, \`Model/definition/relationships.tmdl\`, and \`Model/diagramLayout.json\`. All 28 redundant source table TMDLs and 40 exclusive local-date TMDLs were removed **from the QA copy only**. No other files changed. Exact relative-file SHA-256 comparisons and JSON parsing confirmed the scope.

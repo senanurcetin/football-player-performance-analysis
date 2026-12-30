@@ -9,7 +9,7 @@ This directory is the **versioned, editable PBIP/PBIR/TMDL snapshot** of the rep
 
 ## Provenance
 
-- Captured from the owner's imported Desktop project in Documents/NEXUSENA-Football-PBI.
+- Captured from the owner's imported Desktop project in Documents/NEXUS-Football-PBI.
 - 13 report pages, 308 visuals, 30 analytic chart visuals.
 - 31 governed Workintech BigQuery connector partitions contain BillingProject=workintech-working and reference 22 nexus_football_mart + 9 nexus_football_ml tables. Their physical table-column contract passed independently.
 - The actual user-edited project **also includes 34 other imported/duplicate BigQuery connector table definitions**. Several are used by relationships, so no clean-up was performed. This source edition preserves the original relationship graph pending an explicit reconciliation.

@@ -22,7 +22,7 @@ Local provenance: the recovery folder at C:\ProgramData\SentinelX\workspace\foot
 
 ## Power BI editions
 
-- **User's actual rendered PBIP:** C:\Users\MONSTER\Documents\NEXUSENA-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip
+- **User's actual rendered PBIP:** C:\Users\MONSTER\Documents\NEXUS-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip
 - **Dated repository source:** [Workintech PBIP](../powerbi/workintech-20261027/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip). This is a separate, editable copy without the machine's local cache or credentials.
 - **Earlier report:** [Legacy production-connected PBIP](../powerbi/workspace/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip), preserved.
 - **Synthetic regression edition:** [Offline demo](../powerbi/offline-demo/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip), not actual player values.
