@@ -20,15 +20,15 @@ An end-to-end **historical football analytics** project connecting BigQuery/dbt 
 
 **Workintech warehouse evidence:** 46/46 dbt models, 243/243 successful dbt tests, seven ML outputs and 31/31 governed physical Power BI source contracts in the owner-authorized recovery. Three additional unique sources lie outside the 31-table contract. The archive's latest match is **6 July 2026**; there is no claim of live October fixtures.
 
-**[Current verified status](docs/PROJECT_STATUS.md)** · **[34-source PBIP](powerbi/workintech-20261028/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip)** · **[Docs](docs/README.md)** · **[27 October genuine screenshots](docs/assets/screenshots/README.md)** · **[Local cutover and rollback](docs/WORKINTECH_PRODUCTION_PROMOTION_20261028.md)**
+**[Current verified status](docs/PROJECT_STATUS.md)** · **[34-source PBIP](powerbi/workintech-20261028/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip)** · **[Docs](docs/README.md)** · **[30 December genuine report pages](docs/assets/screenshots/README.md)** · **[Local cutover and rollback](docs/WORKINTECH_PRODUCTION_PROMOTION_20261028.md)**
 
-![Nine genuine Power BI report pages captured 27 October 2026](docs/assets/screenshots/NEXUSENA_Football_Page_Gallery.png)
+![Nine genuine Power BI report pages exported 30 December 2026](docs/assets/screenshots/NEXUSENA_Football_Page_Gallery.png)
 
 ## Project origin — Workintech team project
 
 **This is a collaborative training project developed with a team during the Workintech Data Pro program, not a solo-authored portfolio project.** The repo's foundation also incorporates earlier collaborative/upstream dbt work. The current fork documents subsequent extensions in its analytics models, semantic layer, Power BI reporting, validation, and player-market-value research. Treat those as **repository-level outputs**, not an assertion that one person created every component.
 
-Attribution and historical model provenance are established by the repository's upstream Git history, contributor commits and the collaborative-project statement above. The 27 October Power BI screenshots are historical captures; the owner subsequently accepted the existing visual workstream, but an authenticated post-refresh metric audit remains outstanding.
+Attribution and historical model provenance are established by the repository's upstream Git history, contributor commits and the collaborative-project statement above. The Power BI page images were exported from Desktop on 30 December 2026 after a BigQuery refresh and replace the 27 October captures; the owner subsequently accepted the existing visual workstream, but an authenticated post-refresh metric audit remains outstanding.
 
 ## What the project delivers
 

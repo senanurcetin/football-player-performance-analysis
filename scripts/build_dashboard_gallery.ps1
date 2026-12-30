@@ -34,7 +34,7 @@ $muted=New-Object System.Drawing.SolidBrush([System.Drawing.ColorTranslator]::Fr
 $line=New-Object System.Drawing.Pen([System.Drawing.ColorTranslator]::FromHtml('#347EAC'),1)
 try {
  $g.DrawString('NEXUSENA   /   FOOTBALL INTELLIGENCE',$fontTitle,$white,50,15)
- $g.DrawString('Real Power BI Desktop screenshots | Workintech-connected report | 27 October 2026',$fontSubtitle,$muted,51,56)
+ $g.DrawString('Real Power BI Desktop pages | Workintech-connected report | 30 December 2026',$fontSubtitle,$muted,51,56)
  for($i=0;$i -lt $images.Count;$i++){
   $x=45+($i%3)*665
   $y=99+[Math]::Floor($i/3)*355

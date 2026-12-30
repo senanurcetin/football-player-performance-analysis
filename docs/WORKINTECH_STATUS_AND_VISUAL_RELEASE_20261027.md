@@ -1,5 +1,7 @@
 # NEXUSENA Football Intelligence — Workintech recovery and visual evidence (27 October 2026)
 
+**IMAGES REPLACED (30 December 2026):** The gallery and page images linked from this record now show the NEXUSENA edition, exported from Power BI Desktop on 30 December 2026. The text below describes the original 27 October captures, which remain in Git history. In the new export the fee-premium percentages render correctly; the tooltip currency format does not. See the [capture record](assets/screenshots/README.md).
+
 **POST-CAPTURE SOURCE FIX (27 October, 22:38 local):** The authentic Desktop screenshots are from earlier that day and remain unchanged. Four Power BI visual definitions were corrected without new captures: the fee-premium chart no longer divides percentage axis and labels by one million (1000000D); two currency tooltips now use the properly million-scaled custom format (two commas before M), rather than a literal M suffix; and the main quality donut renders percentages only while the legend retains category names. Five targeted regression tests pass. **Live post-fix Desktop rendering has not been observed.** Other label and table overflow, player-detail and 34 extra import issues remain separate.
 
 

@@ -38,7 +38,7 @@
 | [Same-day valuation event grain — 19 Oct](ML_VALUATION_EVENT_GRAIN_AUDIT_20261019.md) | Canonical player-date rule and conflict exclusion policy | Actual excluded source keys/counts unknown |
 | [Original research plan — 18 Oct](ANALYTICS_ENGINEERING_EXECUTION_PLAN_20261018.md) | Prioritized requirements with later status addendum | Treat its original phase descriptions as historical |
 | [17 Oct Power BI image and KPI audit](POWER_BI_HISTORICAL_VALUE_AUDIT_20261018.md) | 13 screenshots, static values and 365-day definition discrepancy | No new authenticated source reconciliation |
-| [27 October genuine screenshots and manifest](assets/screenshots/README.md) | 13 original captured PNGs | Captured before later visual-format corrections |
+| [30 December genuine page images and manifest](assets/screenshots/README.md) | 13 PNGs exported from Desktop | Replaces the 27 October captures; tooltip currency format still open |
 | [Archived Power BI design/incident records](archive/README.md) | **19 historical technical records** | Not current acceptance documents |
 
 ## Folder structure and maintenance rules

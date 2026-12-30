@@ -1,185 +1,192 @@
 {
-  "captured": "2026-10-27",
-  "source_commit_at_capture": null,
-  "source_pbip": "C:\\Users\\MONSTER\\Documents\\NEXUS-Football-PBI\\FootballPlayerAnalysis\\FootballPlayerAnalysis.pbip",
-  "kind": "13 unmodified, user-provided Power BI Desktop screenshots; source is Workintech-connected imported report",
-  "data_freshness": "Imported public football source snapshot; latest game date 2026-07-06. Screenshots do NOT establish Oct-27 match freshness.",
-  "acceptance": "9 main screens rendered; 2 detail screens show no selected player; 2 tooltip renders; pending visual defect list and owner acceptance.",
+  "captured": "2026-12-30",
+  "source_commit_at_capture": "f10af2c",
+  "source_pbip": "powerbi/workintech-20261028/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip (temporary working copy, see capture_copy_differences)",
+  "kind": "13 pages exported from Power BI Desktop to PDF after a BigQuery refresh, rendered to PNG without retouching; source is the Workintech-connected imported report",
+  "data_freshness": "Imported from BigQuery on 2026-12-30; the source is a historical public football snapshot with latest game date 2026-07-06. The images do NOT establish December 2026 match freshness.",
+  "acceptance": "9 main pages rendered; 2 detail pages show no selected player; 2 tooltip renders; owner acceptance pending.",
   "screen_issue_notes": [
-    "Transfer fee premium chart on 06 shows broken M%/near-zero axis units: visual defect still open.",
+    "Fee premium chart on 06 now renders real percentages; the M% axis defect of the 27 October captures is gone.",
+    "Both tooltips still show unscaled currency (for example a value followed by \",,M\"): display-format defect still open.",
     "Model evaluation and player tables have horizontal scrolling/truncated columns; monitor accessibility.",
-    "Detail screenshots have unselected-player empty cards; show as state evidence, not verified selected-player drillthrough.",
-    "Some narrow legend labels may truncate, and tooltip values/units require parity review."
+    "Detail pages have unselected-player empty cards; show as state evidence, not verified selected-player drillthrough.",
+    "Closing page shows a small white text box in the bottom right corner; it is part of the report and was also visible on 27 October."
   ],
   "captures": [
     {
       "page": "Home",
       "type": "Main",
       "path": "docs/assets/screenshots/production/01_home.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 212729.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 1",
       "size": [
-        2432,
-        1211
+        2560,
+        1440
       ],
-      "sha256": "5e06e6a2c87172c7f705572f27f0be04a382fc2e430d1898c7b03e81e86d321e",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "44244e75b9d869625075f48563175f8ead4299e21f1f672b7a6fd4ffb14b4066",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Player Performance Analysis",
       "type": "Main",
       "path": "docs/assets/screenshots/production/02_player_performance.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 212911.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 2",
       "size": [
-        2436,
-        1216
+        2560,
+        1440
       ],
-      "sha256": "f3c7e23d05a832f150db625d16968f44cb0d24ec12289a255a9daceb32f7e270",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "765ce695ea22f2824c63a40cf7ee3e823d099f63a7d41e506582a4f7cd0d993e",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Player Segmentation",
       "type": "Main",
       "path": "docs/assets/screenshots/production/03_player_segmentation.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213015.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 3",
       "size": [
-        2446,
-        1219
+        2560,
+        1440
       ],
-      "sha256": "0f33b6b5402be9cf464330a994a6d11dc82f370c48d5fa6564d7f51192b111fd",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "8f3da41d87d41da90136f89f664b236c6b34a86d0595232768e2cec169957fdf",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Club & League Analysis",
       "type": "Main",
       "path": "docs/assets/screenshots/production/04_club_league.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213058.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 4",
       "size": [
-        2431,
-        1217
+        2560,
+        1440
       ],
-      "sha256": "81252a48372dd6785cd26dbba88f85224eedc61e5bf6f0c67333e94fdcd02597",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "150f89bcae3c3997e7c06292161b22a8063dc9564c702401ae035d88eb14aa78",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Observed Transfer Outcomes / 365 Days",
       "type": "Main",
       "path": "docs/assets/screenshots/production/05_transfer_success.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213148.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 5",
       "size": [
-        2415,
-        1219
+        2560,
+        1440
       ],
-      "sha256": "300f0e00dcb81c6c894ab6a42eec7695420dd2918c17ba2d4ee4548e89c095c9",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "3a62b12b320e516736a9daf4d2d5a574f7f26f7da9fb55f5904d2539a23fddb4",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Transfer & Market Value Analysis",
       "type": "Main",
       "path": "docs/assets/screenshots/production/06_transfer_market.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213229.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 6",
       "size": [
-        2432,
-        1216
+        2560,
+        1440
       ],
-      "sha256": "b99c75eba4eb31cbbd45afda4df83604630980312bb281bffe8cf277662424a5",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "e98e0a1b52935a1b56b75fe2d6e66c48b0d82d5358b6833ed5cb6f16f3334c08",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Player Market Value Prediction",
       "type": "Main",
       "path": "docs/assets/screenshots/production/07_market_value_prediction.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213307.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 7",
       "size": [
-        2389,
-        1220
+        2560,
+        1440
       ],
-      "sha256": "f03a3ab52fb5bf52ba1ffae22d129f70c60ed4a5831442147f89a2d13a857b9d",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "a183d7e04b59f4f87009c5401e05cb50bb5ffe74f5c3ff7e43c7cf77fbb3f3eb",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "ML Model Reliability",
       "type": "Main",
       "path": "docs/assets/screenshots/production/08_ml_reliability.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213404.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 8",
       "size": [
-        2387,
-        1216
+        2560,
+        1440
       ],
-      "sha256": "20aa47908baa9160860cb3c668bc1ff0e647575dd43ecbf598b3862fc227e3e1",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "c919349891664e741986ce2fbb789488fc5ecad8383e89a36b223009af52159b",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Closing",
       "type": "Main",
       "path": "docs/assets/screenshots/production/09_closing.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213432.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 9",
       "size": [
-        2389,
-        1218
+        2560,
+        1440
       ],
-      "sha256": "cee064272a400f05e22d893a9c94aaa0e7307990cad4ded7c2501c71085f51bb",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "82e69a1e9de1c2d1e40c646c5242f2bfc43517463d4e7bf787e2122f8b03af00",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Player Transfer Detail",
       "type": "Drillthrough",
       "path": "docs/assets/screenshots/production/10_transfer_detail.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213509.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 10",
       "size": [
-        2388,
-        1215
+        2560,
+        1440
       ],
-      "sha256": "d135862545c78f662ff2b0c5954ac3ead1f41dfddc8c84c2e50507a79d61d2f1",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "93cc40a4f8d745490e9450c1da09c9a9dcbcf17261c9cc7a04f5e03f6d33f1a5",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Player Market Value Prediction Detail",
       "type": "Drillthrough",
       "path": "docs/assets/screenshots/production/11_prediction_detail.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213545.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 11",
       "size": [
-        2356,
-        1217
+        2560,
+        1440
       ],
-      "sha256": "76e63a7adc91feb7f6e13c63e3fa68c7239eb49e614599c5b3e3318a95647648",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "e0ebafb81c4b984d1a7765c540f865df4267135014115aabf1bf74962429bc28",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Transfer fee vs value tooltip",
       "type": "Tooltip",
       "path": "docs/assets/screenshots/internal/12_tooltip_transfer.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213618.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 12",
       "size": [
-        555,
-        313
+        1120,
+        640
       ],
-      "sha256": "32916aa466b6e520eefed2e6dac92fbd68efde8a82a894b0302cb903bf4c4e5f",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "e85e1c94bf6f7c0fc9118ef9f39736a4d79a9c362c4776ef0278c7c411edd15d",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     },
     {
       "page": "Player valuation tooltip",
       "type": "Tooltip",
       "path": "docs/assets/screenshots/internal/13_tooltip_prediction.png",
-      "source_filename": "Ekran görüntüsü 2026-10-27 213641.png",
+      "source_filename": "FootballPlayerAnalysis.pdf, page 13",
       "size": [
-        552,
-        315
+        1120,
+        640
       ],
-      "sha256": "31e23cc9a83209af0c7c109bedd3cfa40326b9edea84e6fae24bbcad8d0f4785",
-      "capture_date": "2026-10-27",
-      "provenance": "user-provided genuine Power BI Desktop screenshot; Workintech import"
+      "sha256": "24512846d3ec80b61a288a9205fb471fae4bf8de5b2b462fd3935ba4abefc88c",
+      "capture_date": "2026-12-30",
+      "provenance": "Power BI Desktop \"Export to PDF\" of the NEXUSENA edition, rendered to PNG and cropped to the report page; no retouching"
     }
-  ]
+  ],
+  "capture_copy_differences": [
+    "Two duplicate inactive relationships removed (87 to 85): Power BI Desktop refused to open the model with them.",
+    "BigQuery connection options of dim_national_teams, fct_player_match_performance and fct_player_rolling_form aligned with the other 31 imports (UseStorageApi=false, BillingProject).",
+    "The four hidden pages were made visible so that the PDF export includes them."
+  ],
+  "superseded": "The 27 October 2026 captures with the former NEXUS logo remain in Git history."
 }

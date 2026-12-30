@@ -1,6 +1,6 @@
 # NEXUSENA Power BI design system
 
-**CURRENT VISUAL REFERENCES (27 October):** [Real nine-page montage](assets/screenshots/NEXUSENA_Football_Page_Gallery.png) and [individual screenshot gallery](assets/screenshots/README.md) reflect the latest user-visible NEXUSENA midnight palette, navigation, and report typography. Value axes and tooltip currency/percentage format issues identified on pages 06 and both hidden tooltips remain open; do not standardize the incorrect M% units.
+**CURRENT VISUAL REFERENCES (30 December 2026):** [Real nine-page montage](assets/screenshots/NEXUSENA_Football_Page_Gallery.png) and [individual page gallery](assets/screenshots/README.md) reflect the latest NEXUSENA midnight palette, logo, navigation, and report typography. The percentage axis on page 06 now renders correctly; the currency format in both hidden tooltips remains open.
 
 
 > **Current evidence (17 October 2026).** [Actual Power BI Desktop screenshots](assets/screenshots/README.md) document nine presentation pages. Remaining refresh, detail interaction and signoff blockers are in [Project status](PROJECT_STATUS.md). Historical implementation notes below retain their original chronology.
