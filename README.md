@@ -16,7 +16,7 @@ An end-to-end **historical football analytics** project connecting BigQuery/dbt 
 
 **Project objective — advanced noncommercial data analytics:** This repository is a professional technical/research and portfolio project, **not** a commercial software product. Success is measured by the quality of its datasets, reproducible pipelines, SQL/dbt modeling, statistically sound ML evaluation, interactive BI and clear technical explanation. Power BI Service publication, paid hosting, continuous live match feeds, commercial release approvals and service-level operations are **out of scope**, not outstanding completion requirements.
 
-**Current Desktop edition — 28 October 2026:** Owner-reported successful testing of the **34-source, 87-relationship** Power BI model; it was reversibly promoted to the same local PBIP path with a complete backup. All **13 pages and 308 visuals** are preserved. Static and local regression checks passed, but a post-cutover Desktop run was not independently captured.
+**Current Desktop edition — 28 October 2026:** Owner-reported successful testing of the **34-source** Power BI model (87 relationships then, 85 since two duplicates were removed on 30 December 2026); it was reversibly promoted to the same local PBIP path with a complete backup. All **13 pages and 308 visuals** are preserved. Static and local regression checks passed, but a post-cutover Desktop run was not independently captured.
 
 **Workintech warehouse evidence:** 46/46 dbt models, 243/243 successful dbt tests, seven ML outputs and 31/31 governed physical Power BI source contracts in the owner-authorized recovery. Three additional unique sources lie outside the 31-table contract. The archive's latest match is **6 July 2026**; there is no claim of live October fixtures.
 
@@ -67,7 +67,7 @@ Browse [the current gallery and all 13 hash-verified original screenshots](docs/
 
 | Edition | Editable report | Usage |
 |---|---|---|
-| **28 October — owner-accepted Desktop source** | [34-source Workintech PBIP](powerbi/workintech-20261028/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip) | 87 relationships, 13 pages, 308 visuals, full rollback available |
+| **28 October — owner-accepted Desktop source** | [34-source Workintech PBIP](powerbi/workintech-20261028/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip) | 85 relationships, 13 pages, 308 visuals, full rollback available |
 | 27 October — pre-dedup historical source | [65-source PBIP](powerbi/workintech-20261027/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip) | Previous model edition preserved |
 | Earlier production-connected | [Prior PBIP](powerbi/workspace/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip) | Historical data-analiz-490513 edition, preserved |
 | Offline regression demo | [`powerbi/offline-demo/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip`](powerbi/offline-demo/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip) | Explicitly **synthetic data**, never evidence of actual player outcomes |
