@@ -11,9 +11,9 @@ The following three tables were removed **only in an independently copied PBIP p
 
 | Redundant semantic table | Retained physical BigQuery source | Field compatibility |
 | --- | --- | --- |
-| \`fct_agent_portfolio (2)\` | \`workintech-working.nexus_football_mart.fct_agent_portfolio\` | 17 columns, names/types matched |
-| \`fct_data_coverage_bias (2)\` | \`workintech-working.nexus_football_mart.fct_data_coverage_bias\` | 21 columns, names/types matched |
-| \`fct_transfer_cohort_performance (2)\` | \`workintech-working.nexus_football_mart.fct_transfer_cohort_performance\` | 20 columns, names/types matched |
+| \`fct_agent_portfolio (2)\` | \`workintech-working.nexusena_football_mart.fct_agent_portfolio\` | 17 columns, names/types matched |
+| \`fct_data_coverage_bias (2)\` | \`workintech-working.nexusena_football_mart.fct_data_coverage_bias\` | 21 columns, names/types matched |
+| \`fct_transfer_cohort_performance (2)\` | \`workintech-working.nexusena_football_mart.fct_transfer_cohort_performance\` | 20 columns, names/types matched |
 
 Each redundant table was checked for absence of relationships, Power BI visual/query references, DAX measures and textual references in all other source-side files. In the sandbox, only its table definition, its corresponding \`ref table\` and \`PBI_QueryOrder\` entry in \`model.tmdl\`, and its diagram node were adjusted.
 

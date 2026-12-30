@@ -533,7 +533,7 @@ table ml_player_market_value_current_predictions
 				let
 				    Source = GoogleBigQuery.Database([Implementation="2.0",UseStorageApi=false,BillingProject="workintech-working"]),
 				    #"workintech-working" = Source{[Name="workintech-working"]}[Data],
-				    football_ml_Schema = #"workintech-working"{[Name="nexus_football_ml",Kind="Schema"]}[Data],
+				    football_ml_Schema = #"workintech-working"{[Name="nexusena_football_ml",Kind="Schema"]}[Data],
 				    ml_player_market_value_current_predictions_Table = football_ml_Schema{[Name="ml_player_market_value_current_predictions",Kind="Table"]}[Data]
 				in
 				    ml_player_market_value_current_predictions_Table

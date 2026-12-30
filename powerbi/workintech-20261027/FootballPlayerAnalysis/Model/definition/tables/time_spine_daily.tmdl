@@ -23,7 +23,7 @@ table time_spine_daily
 				let
 				    Source = GoogleBigQuery.Database([Implementation="2.0",UseStorageApi=false,BillingProject="workintech-working"]),
 				    #"workintech-working" = Source{[Name="workintech-working"]}[Data],
-				    football_mart_Schema = #"workintech-working"{[Name="nexus_football_mart",Kind="Schema"]}[Data],
+				    football_mart_Schema = #"workintech-working"{[Name="nexusena_football_mart",Kind="Schema"]}[Data],
 				    time_spine_daily_Table = football_mart_Schema{[Name="time_spine_daily",Kind="Table"]}[Data]
 				in
 				    time_spine_daily_Table

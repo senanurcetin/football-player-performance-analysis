@@ -171,7 +171,7 @@ table dim_date
 				let
 				    Source = GoogleBigQuery.Database([Implementation="2.0",UseStorageApi=false,BillingProject="workintech-working"]),
 				    #"workintech-working" = Source{[Name="workintech-working"]}[Data],
-				    football_mart_Schema = #"workintech-working"{[Name="nexus_football_mart",Kind="Schema"]}[Data],
+				    football_mart_Schema = #"workintech-working"{[Name="nexusena_football_mart",Kind="Schema"]}[Data],
 				    dim_date_Table = football_mart_Schema{[Name="dim_date",Kind="Table"]}[Data]
 				in
 				    dim_date_Table
