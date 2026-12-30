@@ -1,4 +1,4 @@
-"""PBIR NEXUS design and page-registry contracts (source-level, not Desktop proof).
+"""PBIR NEXUSENA design and page-registry contracts (source-level, not Desktop proof).
 
 Run with: python -m unittest discover -s tests -p 'test_powerbi_all_dashboard_quality.py'
 """
@@ -40,10 +40,10 @@ PAGE_CANVASES = {
     "c83db10673c28e3346ae": "#071829",  # Closing / navy
     "91edaa93bbbdbbc8e854": "#091E33",  # Transfer detail / slate lavender
     "MLPlayerDetail": "#091E33",  # Prediction detail / soft lavender
-    "tooltip_transfer_p011": "#091E33",  # Transfer tooltip / NEXUS midnight
-    "tooltip_pred_p012": "#091E33",  # Prediction tooltip / NEXUS midnight
+    "tooltip_transfer_p011": "#091E33",  # Transfer tooltip / NEXUSENA midnight
+    "tooltip_pred_p012": "#091E33",  # Prediction tooltip / NEXUSENA midnight
 }
-THEME = "NEXUSMidnight-20261016-v3.json"
+THEME = "NEXUSENAMidnight-20261016-v3.json"
 CHART_TYPES = {
     "clusteredBarChart", "clusteredColumnChart", "lineChart", "scatterChart",
     "donutChart", "treemap", "tableEx", "pivotTable", "card",
@@ -118,7 +118,7 @@ class EveryDashboardSourceContract(unittest.TestCase):
                         self.assertEqual(page["visibility"], "HiddenInViewMode")
                         self.assertEqual(page["type"], "Drillthrough")
 
-    def test_registered_nexus_theme_applies_to_all_visual_types(self):
+    def test_registered_nexusena_theme_applies_to_all_visual_types(self):
         for mode in MODES:
             report = project(mode) / "Report"
             definition = obj(report / "definition" / "report.json")
@@ -256,7 +256,7 @@ class EveryDashboardSourceContract(unittest.TestCase):
                 for item in packages[0]["items"]:
                     self.assertTrue((current / item["path"]).is_file(), item["path"])
 
-    def test_single_nexus_editorial_home_and_closing_with_intact_navigation(self):
+    def test_single_nexusena_editorial_home_and_closing_with_intact_navigation(self):
         home = "5cb4db7e746975558322"
         closing = "c83db10673c28e3346ae"
         for mode in MODES:
@@ -297,7 +297,7 @@ class EveryDashboardSourceContract(unittest.TestCase):
         # gallery is a new set of genuine 2026-10-17 Desktop captures.
         evidence_dir = ROOT / "docs" / "assets" / "screenshots"
         self.assertTrue((evidence_dir / "capture_manifest.json").is_file())
-        self.assertTrue((evidence_dir / "NEXUS_Football_Page_Gallery.png").is_file())
+        self.assertTrue((evidence_dir / "NEXUSENA_Football_Page_Gallery.png").is_file())
         self.assertEqual(len(list((evidence_dir / "production").glob("*.png"))), 11)
         self.assertEqual(len(list((evidence_dir / "portfolio").glob("*.png"))), 9)
         self.assertEqual(len(list((evidence_dir / "internal").glob("*.png"))), 2)
@@ -305,7 +305,7 @@ class EveryDashboardSourceContract(unittest.TestCase):
             (ROOT / "docs" / "assets" / "football-analytics-cover.svg").exists()
         )
 
-    def test_primary_analytics_keep_nexus_accents_not_old_green(self):
+    def test_primary_analytics_keep_nexusena_accents_not_old_green(self):
         primary = {
             "d2bc1e6a078c5c5b125c": [
                 "6c68e020599db75da880", "750474d7071b93a004b5",

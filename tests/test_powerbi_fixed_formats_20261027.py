@@ -57,9 +57,11 @@ class TestPowerBIFixedFormats(unittest.TestCase):
             obj["legend"][0]["properties"]["show"]["expr"]["Literal"]["Value"],
             "true")
 
-    def test_no_replacement_pngs_claiming_fresh_desktop_render(self):
+    def test_capture_manifest_states_date_and_provenance(self):
         manifest=json.loads((ROOT/"docs/assets/screenshots/capture_manifest.json").read_text("utf8"))
-        self.assertEqual(manifest["captured"],"2026-10-27")
+        self.assertEqual(manifest["captured"],"2026-12-30")
+        self.assertTrue(manifest["capture_copy_differences"])
+        self.assertTrue(all("Power BI Desktop" in r["provenance"] for r in manifest["captures"]))
         self.assertEqual(len(manifest["captures"]),13)
         self.assertTrue(all(r["sha256"] for r in manifest["captures"]))
 

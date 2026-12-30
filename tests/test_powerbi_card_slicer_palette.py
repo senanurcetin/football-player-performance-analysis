@@ -1,4 +1,4 @@
-"""Guard NEXUS card and slicer colors without changing native data bindings.
+"""Guard NEXUSENA card and slicer colors without changing native data bindings.
 
 These source-only checks cannot establish actual Power BI Desktop rendering.
 """
@@ -29,8 +29,8 @@ def lit(obj):
     return obj["expr"]["Literal"]["Value"].strip("'")
 
 
-class NexusCardSlicerPaletteTests(unittest.TestCase):
-    def test_card_and_slicer_visuals_are_nexus_colored_and_data_bound(self):
+class NexusenaCardSlicerPaletteTests(unittest.TestCase):
+    def test_card_and_slicer_visuals_are_nexusena_colored_and_data_bound(self):
         count = {"workspace": 0, "offline-demo": 0}
         for page in PAGES:
             prod = visuals("workspace", page)

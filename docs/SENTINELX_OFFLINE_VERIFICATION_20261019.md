@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — independently executed offline verification
+# NEXUSENA Football Intelligence — independently executed offline verification
 
 **Execution date:** 19 October 2026. **Source revision:** `e84632af9aee1a3552a6d1904aa645ec1adc7a65` (`main` at verification time). **Operator context:** SentinelX-connected Windows host, separate GitHub checkout under an agent-controlled workspace. The user's earlier checkout was not edited. **No productization.**
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only, budget-capped BigQuery quality gate for NEXUS Football PBIP.
+"""Read-only, budget-capped BigQuery quality gate for NEXUSENA Football PBIP.
 
 Explicitly invoked by the owner. Never changes warehouse data, refreshes
 Power BI Desktop, or asserts that any visual rendered successfully.

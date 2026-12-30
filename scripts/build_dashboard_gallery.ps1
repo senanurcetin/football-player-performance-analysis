@@ -33,8 +33,8 @@ $white=[System.Drawing.Brushes]::White
 $muted=New-Object System.Drawing.SolidBrush([System.Drawing.ColorTranslator]::FromHtml('#ACCAE6'))
 $line=New-Object System.Drawing.Pen([System.Drawing.ColorTranslator]::FromHtml('#347EAC'),1)
 try {
- $g.DrawString('NEXUS   /   FOOTBALL INTELLIGENCE',$fontTitle,$white,50,15)
- $g.DrawString('Real Power BI Desktop screenshots | Workintech-connected report | 27 October 2026',$fontSubtitle,$muted,51,56)
+ $g.DrawString('NEXUSENA   /   FOOTBALL INTELLIGENCE',$fontTitle,$white,50,15)
+ $g.DrawString('Real Power BI Desktop pages | Workintech-connected report | 30 December 2026',$fontSubtitle,$muted,51,56)
  for($i=0;$i -lt $images.Count;$i++){
   $x=45+($i%3)*665
   $y=99+[Math]::Floor($i/3)*355
@@ -53,9 +53,9 @@ try {
    $g.DrawString($images[$i][1],$fontLabel,$white,$x+3,$y+322)
   } finally{$source.Dispose()}
  }
- $output=Join-Path $base 'NEXUS_Football_Page_Gallery.png'
+ $output=Join-Path $base 'NEXUSENA_Football_Page_Gallery.png'
  $bmp.Save($output,[System.Drawing.Imaging.ImageFormat]::Png)
- Write-Output ('NEXUS_NEW_SCREENSHOT_GALLERY='+$output)
+ Write-Output ('NEXUSENA_NEW_SCREENSHOT_GALLERY='+$output)
  Write-Output ('PNG_RESOLUTION='+$width+'x'+$height)
 } finally {
  $g.Dispose()

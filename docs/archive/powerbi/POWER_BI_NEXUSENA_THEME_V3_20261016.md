@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — Midnight V3 Design Baseline
+# NEXUSENA Football Intelligence — Midnight V3 Design Baseline
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -11,13 +11,13 @@
 
 The report's previous registered theme still defaulted to **white** visualization surfaces and dark ink despite the 14 October 2026 dark analytical canvas redesign. That could make a newly created or unformatted native Power BI chart look like a pasted white rectangle. V3 instead makes the default surfaces navy and keeps accessible text hierarchy, without changing the individually authored native visual layouts.
 
-- Registered theme: `NEXUSMidnight-20261016-v3.json` in both `Report/StaticResources/RegisteredResources/` folders.
+- Registered theme: `NEXUSENAMidnight-20261016-v3.json` in both `Report/StaticResources/RegisteredResources/` folders.
 - Report manifest: `Report/definition/report.json` now selects V3. The old V2 resource is kept for traceability.
 - Canvas fallback: `#091E33`; chart fallback: `#10283F`; muted border: `#294761`.
 - Primary labels: `#ECF4FF`; secondary labels: `#B9D1E8`.
-- Approved NEXUS 2.0 series accents in order: `#4EA8FF`, `#8F9BFF`, `#00E0FF`, `#6E55C6`; remaining palette slots are unchanged.
+- Approved NEXUSENA 2.0 series accents in order: `#4EA8FF`, `#8F9BFF`, `#00E0FF`, `#6E55C6`; remaining palette slots are unchanged.
 - All 13 currently registered native theme visual categories use the same dark default chrome. Existing per-visual settings can override the theme. The two native 560×320 tooltip pages were also restyled explicitly: deep-navy canvas, graphite data panels, muted-blue borders, white chart headings and legible axis labels. Their existing queryState, statistics, hover context, legend roles, placement and navigation are preserved in both source editions.
-- Existing **NEXUS official transparent logo PNG** remains registered and referenced across the report; it is not replaced by a redesigned or generated wordmark.
+- Existing **NEXUSENA official transparent logo PNG** remains registered and referenced across the report; it is not replaced by a redesigned or generated wordmark.
 
 ## Auditable on-screen provenance
 

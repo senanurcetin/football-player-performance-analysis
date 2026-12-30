@@ -1,4 +1,4 @@
-"""Production-only NEXUS Power BI architecture and source safety contracts.
+"""Production-only NEXUSENA Power BI architecture and source safety contracts.
 
 Only powerbi/workspace may be released. The separate offline fixtures retain
 truthful provenance internally and are NOT a substitute for connected data.

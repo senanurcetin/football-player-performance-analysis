@@ -1,4 +1,4 @@
-# NEXUS Football — Power BI Desktop production handoff
+# NEXUSENA Football — Power BI Desktop production handoff
 
 **LATEST OWNER DESKTOP HANDOFF (27 OCTOBER):** See [27 October verified Workintech release record](WORKINTECH_STATUS_AND_VISUAL_RELEASE_20261027.md). The active owner-edited Power BI file is C:\Users\MONSTER\Documents\NEXUS-Football-PBI\FootballPlayerAnalysis\FootballPlayerAnalysis.pbip. A separate [versioned Workintech source edition](../powerbi/workintech-20261027/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip) and [13 current Desktop captures](assets/screenshots/README.md) are in this repository. The older data-analiz-490513 and main-repository instructions below are **legacy environment instructions**, not the current Workintech target. Avoid importing another copy of the 31 governed tables using Navigator.
 
@@ -22,7 +22,7 @@ The `workspace` PBIP is the real-data edition. The `offline-demo` PBIP uses dete
 3. Inspect the JSON `source_checks` outcome: `PASS`, `WARN` or `FAIL`. Layout geometry warnings remain warnings requiring inspection; check errors are release blockers. Git SHA is recorded when Git is available.
 4. The output always marks `powerbi_desktop_refresh` and `bigquery_production_reconciliation` as `NOT_VERIFIED`, and `portfolio_release` as `HOLD`. Even a source `PASS` does not establish actual visual or BigQuery success.
 
-The script calls the repository's existing project, demo, visual-bindings, layout and NEXUS audits, followed by Python Power BI unittests. It consumes no hosted GitHub Actions minutes and does not change warehouse records.
+The script calls the repository's existing project, demo, visual-bindings, layout and NEXUSENA audits, followed by Python Power BI unittests. It consumes no hosted GitHub Actions minutes and does not change warehouse records.
 
 ## 2. Open the real-data PBIP
 
@@ -48,11 +48,11 @@ After refreshing the **production workspace PBIP**, select a known club with non
 
 | Surface | Expected evidence |
 | --- | --- |
-| 9 visible report pages | Current real-data charts, units and titles; NEXUS navy backgrounds readable at 100% zoom |
+| 9 visible report pages | Current real-data charts, units and titles; NEXUSENA navy backgrounds readable at 100% zoom |
 | 2 hidden drillthrough pages | Entry point, filter context, clear table labels |
 | 2 tooltip pages | 560×320 hover content not clipped |
 | Navigation | Home, left rail, footer, Closing return, filters and keyboard focus work |
-| Branding | Original/cropped NEXUS logo renders without SVG failures or overlap |
+| Branding | Original/cropped NEXUSENA logo renders without SVG failures or overlap |
 | Transfers | 365-day observed outcomes (20 percentage-point criterion) distinct from ML predictions |
 | Warehouse | Zero refresh errors; KPI totals reconcile to governed BigQuery marts |
 | Sign-off | Version/commit, data source, refresh time, actual screenshots and blockers recorded |

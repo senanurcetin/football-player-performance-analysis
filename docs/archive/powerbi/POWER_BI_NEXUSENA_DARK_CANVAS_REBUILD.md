@@ -1,4 +1,4 @@
-# NEXUS Football — Dark Analytical Canvas Rebuild
+# NEXUSENA Football — Dark Analytical Canvas Rebuild
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -10,20 +10,20 @@
 
 ## Design problem and implemented direction
 
-The previous report had a navy NEXUS outer canvas containing disconnected white or pale-blue charts. These rectangles looked pasted onto a dark background and degraded the visual unity of the report. This source-level package replaces chart surface and axis-label presentation across the analytical and detail pages with a deliberately integrated dark composition:
+The previous report had a navy NEXUSENA outer canvas containing disconnected white or pale-blue charts. These rectangles looked pasted onto a dark background and degraded the visual unity of the report. This source-level package replaces chart surface and axis-label presentation across the analytical and detail pages with a deliberately integrated dark composition:
 
-- Native data-bound chart backgrounds: **NEXUS graphite navy `#10283F`** instead of bright white, near-white or greenish off-white.
+- Native data-bound chart backgrounds: **NEXUSENA graphite navy `#10283F`** instead of bright white, near-white or greenish off-white.
 - Native chart title and data-label ink: **`#ECF4FF`**, bright enough to remain legible on navy.
 - Secondary axes: muted legible steel blue **`#AFC5DD`**; supporting values `#B9D1E8`.
 - Outlines: restrained deep-blue borders such as `#294761`, `#345A7A`, `#46648B`, rather than conspicuous light-blue boxes.
-- NEXUS blue and lavender original data-series palettes and previously rebuilt editorial navigation/brand signature remain intact.
+- NEXUSENA blue and lavender original data-series palettes and previously rebuilt editorial navigation/brand signature remain intact.
 - Native table column-header backing colors (including ML Reliability) remain deliberately dark with white type; a first-pass accidental header-background recolor was detected in source tests and corrected before this change was accepted.
 
 **What was actually changed:** 36 native data-bound analytical visuals in each of production and QA fixture editions (72 native visual JSON files). The exact set is defined by editable PBIR chart/table types, not by hardcoded placeholder images. The rework is a foundational dark-surfaces pass within an ongoing complete professional redesign, not the final structural transformation of all pages.
 
 ## Data, model and provenance
 
-No `queryState`, DAX, Power Query M, registered NEXUS logo resource, visual page navigation, BigQuery connector, source credentials, or semantic model partition is changed. The live dataset still points to the existing BigQuery project, with its separately documented warehouse freshness checks.
+No `queryState`, DAX, Power Query M, registered NEXUSENA logo resource, visual page navigation, BigQuery connector, source credentials, or semantic model partition is changed. The live dataset still points to the existing BigQuery project, with its separately documented warehouse freshness checks.
 
 **Public/professional deliverable:** the `workspace` production PBIP. It contains no synthetic/demo banners or tags and must only be presented with actual verified production data. The standalone `offline-demo` fixture is **not** a customer-facing deliverable; its truthful synthetic-data provenance stays explicit so that synthetic data is not misrepresented as authentic. Do not include its mock metrics or screenshots in client materials.
 

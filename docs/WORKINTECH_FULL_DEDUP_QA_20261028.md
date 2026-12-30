@@ -1,4 +1,4 @@
-# NEXUS Football — full duplicate-import consolidation in isolated QA
+# NEXUSENA Football — full duplicate-import consolidation in isolated QA
 
 **SUBSEQUENT OWNER ACCEPTANCE AND PROMOTION:** The model in this isolated QA report was later reported as working by the owner and promoted into the active Windows Desktop PBIP directory after strict byte-level comparison, application-closed check and complete rollback backup. See [28 October source promotion report](WORKINTECH_PRODUCTION_PROMOTION_20261028.md). The paragraphs below record the *earlier QA phase* and remain unchanged as historical evidence.
 

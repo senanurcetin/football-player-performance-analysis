@@ -1,4 +1,4 @@
-"""Guard native NEXUS editorial covers and honest, unobtrusive demo labeling.
+"""Guard native NEXUSENA editorial covers and honest, unobtrusive demo labeling.
 
 This test checks source structure only, not actual Power BI Desktop rendering.
 """
@@ -9,7 +9,7 @@ import unittest
 ROOT=Path(__file__).resolve().parents[1]
 HOME="5cb4db7e746975558322"
 CLOSING="c83db10673c28e3346ae"
-CROP="NEXUS_Official_Transparent_Logo.png"
+CROP="NEXUSENA_Official_Transparent_Logo.png"
 LINKS=(
  ("e05ec85d07e31d70040e",68,412),
  ("18a7cb26e6d2e25c2688",431,412),

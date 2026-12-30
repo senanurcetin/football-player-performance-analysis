@@ -1,4 +1,4 @@
-"""Guard the published NEXUS canvas documentation against PBIR source drift.
+"""Guard the published NEXUSENA canvas documentation against PBIR source drift.
 
 Source-only: this is not a Power BI Desktop render or BigQuery refresh test.
 """

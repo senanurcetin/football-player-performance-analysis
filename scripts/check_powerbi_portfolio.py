@@ -41,9 +41,9 @@ def check() -> dict:
     if len(bigquery)<25:errors.append(f"Production BigQuery sources unexpectedly reduced: {len(bigquery)}")
     report=json.loads((PROD/"Report"/"definition"/"report.json").read_text(encoding="utf-8-sig"))
     items=[x.get("name") for pack in report.get("resourcePackages",[]) for x in pack.get("items",[])]
-    if "NEXUS_Official_Transparent_Logo.png" not in items:errors.append("Official transparent NEXUS 2.0 branding absent")
-    if not (PROD/"Report"/"StaticResources"/"RegisteredResources"/"NEXUS_Official_Transparent_Logo.png").exists():
-        errors.append("Registered official transparent NEXUS 2.0 logo file absent")
+    if "NEXUSENA_Official_Transparent_Logo.png" not in items:errors.append("Official transparent NEXUSENA 2.0 branding absent")
+    if not (PROD/"Report"/"StaticResources"/"RegisteredResources"/"NEXUSENA_Official_Transparent_Logo.png").exists():
+        errors.append("Registered official transparent NEXUSENA 2.0 logo file absent")
     return {"status":"PASS" if not errors else "FAIL", "pages":len(pages), "visuals":len(visuals),
             "bigquery_source_tables":len(bigquery),"errors":errors,
             "scope":"production PBIP only; static source review, not a Desktop refresh or live warehouse proof"}

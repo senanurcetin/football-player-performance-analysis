@@ -1,6 +1,6 @@
 # Power BI historical screenshot/value reconciliation — 18 October 2026
 
-**Scope:** Static, read-only visual and historical metric comparison for the established NEXUS Football Intelligence project. No new product or visual design, Power BI Service deployment, BigQuery refresh, or new source claims.
+**Scope:** Static, read-only visual and historical metric comparison for the established NEXUSENA Football Intelligence project. No new product or visual design, Power BI Service deployment, BigQuery refresh, or new source claims.
 
 **Status: CONTROLLED / CHECKED for recorded image integrity and the matched historical KPIs below. NOT approved as a complete 13-page runtime or current-data acceptance.**
 

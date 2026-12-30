@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — accepted Workintech PBIP production promotion
+# NEXUSENA Football Intelligence — accepted Workintech PBIP production promotion
 
 **Date:** 28 October 2026. **Scope:** Windows desktop Power BI project source, not a Power BI Service/cloud deployment.
 

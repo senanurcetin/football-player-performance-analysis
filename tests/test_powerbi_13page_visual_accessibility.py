@@ -1,4 +1,4 @@
-"""NEXUS Football PBIR accessibility and selection-safe dashboard regression.
+"""NEXUSENA Football PBIR accessibility and selection-safe dashboard regression.
 
 The QA is source-level: actual Power BI Desktop screenshot acceptance is separate.
 """
@@ -65,7 +65,7 @@ class ScreenshotBackedAccessibility(unittest.TestCase):
     images=[json.loads(f.read_text(encoding="utf-8-sig")) for f in folder.glob("*/visual.json") if json.loads(f.read_text(encoding="utf-8-sig"))["visual"]["visualType"]=="image"]
     self.assertEqual(len(images),1)
     image=images[0]
-    self.assertEqual(image["visual"]["objects"]["general"][0]["properties"]["imageUrl"]["expr"]["ResourcePackageItem"]["ItemName"],"NEXUS_Official_Transparent_Logo.png")
+    self.assertEqual(image["visual"]["objects"]["general"][0]["properties"]["imageUrl"]["expr"]["ResourcePackageItem"]["ItemName"],"NEXUSENA_Official_Transparent_Logo.png")
     self.assertGreater(image["position"]["z"],9500)
 
  def test_kpis_are_blank_when_no_detail_player_filter_exists(self):

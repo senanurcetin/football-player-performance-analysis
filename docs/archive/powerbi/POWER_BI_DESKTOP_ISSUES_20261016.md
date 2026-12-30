@@ -43,7 +43,7 @@ This is a **layout hypothesis grounded in the affected coordinates**, not proof 
 1. Close the previous already-open Desktop report using owner-approved save/discard choices, then open the **new source commit** `powerbi/workspace/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip` (not the offline fixture). A PBIP file update **does not necessarily hot-reload** into an existing Desktop session.
 2. Refresh actual BigQuery Import partitions and inspect any error-dialog details. Avoid creating new Google Cloud credentials or modifying BigQuery data.
 3. Confirm visually that both transfer plots/slicers and Prediction/Detail/Tooltip visuals contain real values and show **no** `Missing_References` field error.
-4. Inspect all **13 pages** at Fit-to-page with 100% visual QA; verify original NEXUS logo, title baseline, filters, KPI values, tooltip interaction, labels, navigation and font glyphs.
+4. Inspect all **13 pages** at Fit-to-page with 100% visual QA; verify original NEXUSENA logo, title baseline, filters, KPI values, tooltip interaction, labels, navigation and font glyphs.
 5. Confirm the quality audit label remains `HISTORICAL / 21 JUN 2026` unless a new authenticated historical warehouse audit truly exists.
 6. Record genuine screenshot evidence and only then promote portfolio publication from `HOLD`.
 

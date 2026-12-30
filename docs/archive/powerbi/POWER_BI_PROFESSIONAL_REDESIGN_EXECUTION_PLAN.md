@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — Professional Design Execution Plan
+# NEXUSENA Football Intelligence — Professional Design Execution Plan
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -11,13 +11,13 @@
 
 ## 1. Problem and outcome
 
-Source-level work has established the navy NEXUS palette, branding, 13-page report structure, typography improvements and most basic geometric guards. At the time of planning, the current main branch passed **87/87 Power BI source tests**, **6/6 source handoff checks**, and the static layout audit reported **zero warnings**. This does **not** establish that the report looks professional when actually rendered in Power BI Desktop. User feedback explicitly identifies generic legacy-dashboard composition and a logo that looks pasted onto the page.
+Source-level work has established the navy NEXUSENA palette, branding, 13-page report structure, typography improvements and most basic geometric guards. At the time of planning, the current main branch passed **87/87 Power BI source tests**, **6/6 source handoff checks**, and the static layout audit reported **zero warnings**. This does **not** establish that the report looks professional when actually rendered in Power BI Desktop. User feedback explicitly identifies generic legacy-dashboard composition and a logo that looks pasted onto the page.
 
 **Design outcome:** a cohesive *Football Intelligence product* where each page conveys a clear analytical question and decision, not a familiar grid of indistinguishable KPI cards, tables and charts. Improve **visual structure, chart selection, analytical narrative, affordances and interaction**, not another cosmetic color/font pass. Keep native editable Power BI assets and truthful data/provenance.
 
 ### Nonnegotiable constraints
 
-1. Preserve original NEXUS wordmark artwork; use measured whitespace, alignment, scale and nonintrusive signature treatment. Never redraw the logo. The existing SVG-in-PBIR rendering capability must be visually verified.
+1. Preserve original NEXUSENA wordmark artwork; use measured whitespace, alignment, scale and nonintrusive signature treatment. Never redraw the logo. The existing SVG-in-PBIR rendering capability must be visually verified.
 2. Production numbers come only from validated BigQuery/model measures. Do not invent insights or baseline percentages to fill the design; a "no evidence" state is better than a fake card.
 3. Never conflate observed 365-day transfer outcomes, retrospective valuations and ML predictions. Show prediction uncertainty, sample coverage, limitations and freshness explicitly wherever relevant.
 4. Production and synthetic PBIR editions must share the same presentation/layout/queries as appropriate, while keeping separate source partitions and accurate, low-noise synthetic-data disclosures.
@@ -31,7 +31,7 @@ Source-level work has established the navy NEXUS palette, branding, 13-page repo
 | Editorial hierarchy | One primary question/insight per page, optional context paragraph, focused KPI strip, one dominant explanatory graphic plus supporting comparisons | A reviewer can state the page's main question in **5 seconds** without reading a dense table |
 | 1280×720 canvas | Consistent left-navigation lane, branded masthead, bounded content grid, fixed footer, 16–24px spacing rhythm | No collision, clipping or off-canvas element in **actual Desktop screenshots**, not just JSON |
 | Typography | Distinct hero / section / data / provenance levels; conventional UI type, meaningful whitespace, not tiny all-caps everywhere | Normal chart labels ≳10–11pt where feasible; primary labels ≳12pt; actual 100% view legible |
-| Chart surfaces | Dark shell `#091E33` / restrained white/near-white analytics panels; purposeful use of NEXUS blue/lavender, not excessive glow or gradient decoration | Color conveys metric role; axis/legend/category labels pass contrast and overlap checks |
+| Chart surfaces | Dark shell `#091E33` / restrained white/near-white analytics panels; purposeful use of NEXUSENA blue/lavender, not excessive glow or gradient decoration | Color conveys metric role; axis/legend/category labels pass contrast and overlap checks |
 | Scales/formatting | Units on every financial/percentage/valuation measure; consistent currency (EUR), per-90 and percentage-point semantics, negative/positive conventions | A percent cannot be confused with a fraction; axis tick labels and table headers fit |
 | Evidence / confidence | Sample-size, missing-fee coverage, observation horizon, model prediction interval, snapshot provenance | No interpretation of a thin sample as a robust ranking; uncertainty remains visible |
 | Logo | Compact signature lockup integrated with title/section rules; no large square brand artwork or disconnected floating overlay | Cropped wordmark loads in Desktop; no blurring/clipping; appropriate negative space |
@@ -48,7 +48,7 @@ These are **design targets**, not claims of current screenshot compliance. Avoid
 - Capture genuine 100% zoom Desktop screenshots of the **nine visible pages**, both hidden drillthrough pages (reached with real filter context), and both tooltip hover states. Capture the offline-demo home and one analytical page separately to check provenance.
 - Classify each screenshot on a 0–3 scale for five dimensions: **hierarchy, graph quality, typography, spacing/brand integration and analytical clarity**. Produce a prioritized annotated defect register with affected page/visual ID and source path.
 - Record the exact build, Git SHA, page IDs, data source (BigQuery vs synthetic), data-refresh status and known limitations. Mask personal identifiers/connection details.
-- Confirm the original NEXUS wordmark actually renders; a valid PBIR JSON resource reference alone is insufficient.
+- Confirm the original NEXUSENA wordmark actually renders; a valid PBIR JSON resource reference alone is insufficient.
 
 **Gate:** a reproducible baseline screenshot matrix plus page-specific evidence. If actual screenshots cannot be obtained, do not declare visual completion and do not add ornamental changes blindly.
 

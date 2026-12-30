@@ -1,6 +1,6 @@
-# NEXUS Football Intelligence — Workintech accepted source (28 October 2026)
+# NEXUSENA Football Intelligence — Workintech accepted source (28 October 2026)
 
-This is the versioned PBIP source corresponding byte-for-byte to the 34-BigQuery-source model promoted to the owner's existing Documents/NEXUS-Football-PBI path on 28 October 2026 after the owner reported successful testing.
+This is the versioned PBIP source. Before the December 2026 rename to NEXUSENA, which changed only the registered logo, the theme name, the logo alt text and one Home text line, it corresponded byte-for-byte to the 34-BigQuery-source model promoted to the owner's existing Documents/NEXUS-Football-PBI path on 28 October 2026 after the owner reported successful testing.
 
 **Open:** [FootballPlayerAnalysis.pbip](FootballPlayerAnalysis/FootballPlayerAnalysis.pbip)
 

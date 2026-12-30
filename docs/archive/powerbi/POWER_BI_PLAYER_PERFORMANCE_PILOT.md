@@ -32,7 +32,7 @@ This is a substantive **information hierarchy and geometric composition** change
 | Age Group: Rate + Market Value | 420 / 452 / 327 / 219 | 440 / 474 / 327 / 197 | Age-cohort evidence |
 | Player pivot evidence table | 755 / 450 / 522 / 220 | 779 / 474 / 496 / 197 | Detailed player metrics and market-value record |
 
-Left-side **position / club slicers** and the seven-button navigation rail remain functional and keep their original bounds, original queryState and selections. Data-chart query references, native chart types, tooltip projections, DAX, model tables, BigQuery source, production/demo provenance, footer location (**y=679**) and registered NEXUS assets have **not** changed.
+Left-side **position / club slicers** and the seven-button navigation rail remain functional and keep their original bounds, original queryState and selections. Data-chart query references, native chart types, tooltip projections, DAX, model tables, BigQuery source, production/demo provenance, footer location (**y=679**) and registered NEXUSENA assets have **not** changed.
 
 ### Native editorial elements
 

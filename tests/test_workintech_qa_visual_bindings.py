@@ -9,7 +9,7 @@ AUDIT=Path(r"C:\ProgramData\SentinelX\workspace\football-recovery-20261027\power
 SANDBOX=Path(r"C:\ProgramData\SentinelX\workspace\football-recovery-20261027\powerbi-full-dedup-qa-20261028\FootballPlayerAnalysis")
 def imported():
     script=REPO/"scripts/check_workintech_qa_visual_bindings.py"
-    spec=importlib.util.spec_from_file_location("nexus_visual_bindings",script)
+    spec=importlib.util.spec_from_file_location("nexusena_visual_bindings",script)
     obj=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(obj)
     return obj

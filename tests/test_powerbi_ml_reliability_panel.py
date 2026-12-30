@@ -1,4 +1,4 @@
-"""ML reliability visual integrity guard for the editable NEXUS Football PBIR.
+"""ML reliability visual integrity guard for the editable NEXUSENA Football PBIR.
 
 Source-only assertions; no Power BI Desktop refresh, DAX verification, or
 screen-reader behavior is certified by these tests.

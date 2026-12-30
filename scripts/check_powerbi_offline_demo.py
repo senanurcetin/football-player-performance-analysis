@@ -369,7 +369,7 @@ def main():
     theme = load_json(DEMO / "Report" / "StaticResources" / "SharedResources" /
                       "BuiltInThemes" / "AccessibleTidal.json")
     check(theme.get("dataColors", [None])[0] == "#4EA8FF",
-          "Demo theme differs from NEXUS blue palette")
+          "Demo theme differs from NEXUSENA blue palette")
     table_count, relation_count = check_demo_relationships(demo_tables)
     if errors:
         print("Offline PBIP checks FAILED:")

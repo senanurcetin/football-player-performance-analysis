@@ -1,8 +1,8 @@
-"""Focused unit tests for the source-only NEXUS Power BI product guard."""
+"""Focused unit tests for the source-only NEXUSENA Power BI product guard."""
 import tempfile
 import unittest
 from pathlib import Path
-from scripts.check_powerbi_nexus_product import HEX, LEGACY, detail_visuals
+from scripts.check_powerbi_nexusena_product import HEX, LEGACY, detail_visuals
 
 
 class ProductSourceTests(unittest.TestCase):

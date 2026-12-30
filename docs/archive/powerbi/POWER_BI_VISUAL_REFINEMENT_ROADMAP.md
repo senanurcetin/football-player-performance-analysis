@@ -1,4 +1,4 @@
-# NEXUS Football — Power BI visual refinement roadmap
+# NEXUSENA Football — Power BI visual refinement roadmap
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -14,7 +14,7 @@
 
 ## Product direction
 
-One editable 13-page PBIR report with a restrained dark NEXUS identity; not a duplicate deck, generated dashboard image, or redesign that destroys analytic bindings. Apply typography and spacing improvements **inside native visuals**, protect honest metric semantics and accessibility, and keep production/demo PBIR styles in parity.
+One editable 13-page PBIR report with a restrained dark NEXUSENA identity; not a duplicate deck, generated dashboard image, or redesign that destroys analytic bindings. Apply typography and spacing improvements **inside native visuals**, protect honest metric semantics and accessibility, and keep production/demo PBIR styles in parity.
 
 | Element | Source token / standard |
 | --- | --- |
@@ -60,7 +60,7 @@ New `tests/test_powerbi_player_performance_layout.py` checks KPI rhythm, all bou
 
 ## Stage 3 source implementation — Segmentation / Club & League
 
-Both editions now present the 8 native, data-bound two-page charts with **11pt category/value-axis titles** (previously 10pt). The 13pt chart headings, 11pt data labels, white panels, NEXUS blue/lavender data accents, filtering, original category/value projections, and the asymmetric 1280×720 compositions remain intact.
+Both editions now present the 8 native, data-bound two-page charts with **11pt category/value-axis titles** (previously 10pt). The 13pt chart headings, 11pt data labels, white panels, NEXUSENA blue/lavender data accents, filtering, original category/value projections, and the asymmetric 1280×720 compositions remain intact.
 
 Business titles now reveal what is aggregated:
 - Segmentation: **Player Goals by Club** for `Sum(fct_player_performance.total_goals)`, and **Total Market Value by Position** for `Sum(fct_player_performance.market_value_in_eur)`.
@@ -87,27 +87,27 @@ The existing `tests/test_powerbi_transfer_value_editorial.py` now expects 11pt f
 
 ## Stage 5 source implementation — Home / Closing navigation
 
-The original NEXUS logo and established hero copy on the dark `#071829` canvas are preserved. This narrow native Power BI interaction pass improves **all seven Home module links** and the Closing-to-Home CTA in both `workspace` and `offline-demo`.
+The original NEXUSENA logo and established hero copy on the dark `#071829` canvas are preserved. This narrow native Power BI interaction pass improves **all seven Home module links** and the Closing-to-Home CTA in both `workspace` and `offline-demo`.
 
 - The Home module links now use uniform **13pt** button text (previously 12pt), with each default, hover and selected state carrying an explicit identical label. Previously the Player Performance hover/selected states and Clubs & Leagues hover state had no own text literal and relied on inherited formatting.
-- Keep the original seven PageNavigation destinations, 392×34 button geometry, 37px vertical rhythm, and NEXUS surfaces: default `#173451`, hover `#245078`, selected `#285E9D`. Keep the short, numbered module names and accessible alternative text.
-- The Closing action now reads **← BACK TO HOME** in all states (was **← EXPLORE THE REPORT**, despite always navigating to Home), grows from 13pt to 14pt, and has a distinct NEXUS selected fill `#285E9D`. Its native Home route, alt text, size, position and brand/logo geometry stay intact.
+- Keep the original seven PageNavigation destinations, 392×34 button geometry, 37px vertical rhythm, and NEXUSENA surfaces: default `#173451`, hover `#245078`, selected `#285E9D`. Keep the short, numbered module names and accessible alternative text.
+- The Closing action now reads **← BACK TO HOME** in all states (was **← EXPLORE THE REPORT**, despite always navigating to Home), grows from 13pt to 14pt, and has a distinct NEXUSENA selected fill `#285E9D`. Its native Home route, alt text, size, position and brand/logo geometry stay intact.
 - New `tests/test_powerbi_home_closing_states.py` checks both report editions, full native PageNavigation destinations, per-state labels/font sizes, control colors, and Closing CTA semantics.
 
 This is a PBIR source-state contract; Power BI Desktop must still establish actual hover, focus, keyboard navigation and label wrapping behavior. There is no claim of a rendered screenshot, passing BigQuery refresh or finished release. **HOLD** remains until engine-level acceptance.
 
 ## Stage 6 source implementation — native contextual tooltip polish
 
-An audit of the **two hidden 560×320 tooltip pages** found lingering legacy green visuals, despite already-correct pale NEXUS page canvases. The visual-level background of the transfer and prediction header was `#2E6B45`, chart/card panels used `#F6FBF5`, and axis labels were green-gray `#536A60`. Each tooltip still presented mixed-language labels, a 9pt title, and 8pt chart labels.
+An audit of the **two hidden 560×320 tooltip pages** found lingering legacy green visuals, despite already-correct pale NEXUSENA page canvases. The visual-level background of the transfer and prediction header was `#2E6B45`, chart/card panels used `#F6FBF5`, and axis labels were green-gray `#536A60`. Each tooltip still presented mixed-language labels, a 9pt title, and 8pt chart labels.
 
 This source pass revises three existing native visuals per tooltip, in **both** production and synthetic PBIR editions:
 
-- Header strips use NEXUS navy `#173451`, concise English module labels and 11pt white text; original positions (x=10, y=8, 540×28) remain unchanged.
+- Header strips use NEXUSENA navy `#173451`, concise English module labels and 11pt white text; original positions (x=10, y=8, 540×28) remain unchanged.
 - Existing scatter and multi-row metric cards retain bound queryState, tooltip filter context and 560×320 geometry. Their light surfaces are white, 11pt title text is `#122942`, scatter axis/legend and card headings are 9pt, with slate axis labels `#526981`.
 - Scatter headings now distinguish **average fee versus premium/discount (%)** and **predicted value versus upside (%)**, rather than mixing unrelated or ambiguous translated terms.
 - The 1280×720 hidden **Prediction Detail** report had an obviously corrupt bilingual string (`li taşır.`) and an ungrounded suggestion that a narrow interval proves high model confidence. Its five 9pt explanatory bullets now distinguish forecast upside from realized outcomes, clarify that model intervals are not guarantees, and keep the scouting judgment appropriately qualified.
 
-The new `tests/test_powerbi_tooltip_and_prediction_context.py` checks the two native tooltip canvases, geometry, per-visual NEXUS styles and edition parity, plus the Prediction Detail explanation. **No** DAX, schema, BigQuery source, visuals’ underlying projections, model uncertainty computation or original logo resource has changed.
+The new `tests/test_powerbi_tooltip_and_prediction_context.py` checks the two native tooltip canvases, geometry, per-visual NEXUSENA styles and edition parity, plus the Prediction Detail explanation. **No** DAX, schema, BigQuery source, visuals’ underlying projections, model uncertainty computation or original logo resource has changed.
 
 **Desktop acceptance required:** render tooltips from actual parent report visuals and verify the compact legends/headers are not clipped. Confirm Prediction Detail text fits at 100% zoom and actual player-context drillthrough filters work. Source-only tests do not prove hover/keyboard behavior. Hosted CI remains explicitly gated by the separate CI-last policy; release is **HOLD**.
 
@@ -115,7 +115,7 @@ The new `tests/test_powerbi_tooltip_and_prediction_context.py` checks the two na
 
 With the authorized Windows device reachable, the current source repository was cloned into a **temporary local audit checkout**, without any hosted CI run. Real local execution initially reported **2 failures among 79** Power BI source unittests: a stale Transfer Success lower-row expectation (260px instead of native 239px), and an authentic ML Reliability Home-button overlap with the registered logo. This work corrects both source defects and strengthens their regression coverage.
 
-The comprehensive handoff additionally exposed **two layout warnings** (one per PBIP edition): the legacy **Transfer Hacmi** column chart at x=353, y=470 overlapped the 615px transaction evidence table by approximately 87% and extended below the footer. It has been preserved, relabeled **Transfers by Position**, given NEXUS styling, and moved to the unoccupied lower-right panel at **x=985, y=470, 248×201**. The 615×201 table remains in place, and the source measures and queryState are unmodified. An explicit test now asserts right-side placement, native Transfer Count aggregation and footer clearance in both report editions.
+The comprehensive handoff additionally exposed **two layout warnings** (one per PBIP edition): the legacy **Transfer Hacmi** column chart at x=353, y=470 overlapped the 615px transaction evidence table by approximately 87% and extended below the footer. It has been preserved, relabeled **Transfers by Position**, given NEXUSENA styling, and moved to the unoccupied lower-right panel at **x=985, y=470, 248×201**. The 615×201 table remains in place, and the source measures and queryState are unmodified. An explicit test now asserts right-side placement, native Transfer Count aggregation and footer clearance in both report editions.
 
 **Executed Windows local evidence on the repaired branch:**
 - **80/80** `test_powerbi_*.py` tests PASS, including the added table/chart collision guard and enhanced Reliability masthead guard.
@@ -137,11 +137,11 @@ python scripts/audit_powerbi_layout.py
 Do not mark the project ready for portfolio screenshots before verifying **real workspace** credentials, error-free refresh and table/tooltip rendering. Synthetic `dim_clubs` 6-row source corrections and the unrelated production `fct_club_risk_profile` refresh triage remain separate acceptance cases.
 
 
-## Stage 7 — Uniform NEXUS card and slicer surfaces (local source proof)
+## Stage 7 — Uniform NEXUSENA card and slicer surfaces (local source proof)
 
 An additional native PBIR audit identified **29 data-bound card and slicer visuals per report edition** across **Transfer & Market Value**, **Player Market Value Prediction**, and **ML Model Reliability**. The older components were visually inconsistent: pale green `#F6FBF5` cards/filters, green-tinted `#EAF6E8` headers, legacy `#75B5EB` borders, grayish `#20323F` text and mostly 8pt titles. Four previously partial replacements were also inconsistent and were included after a new regression test exposed them.
 
-In both production and synthetic PBIR editions, existing native data bindings, filter selection modes, field projections, metric formulas, visual IDs and x/y/width/height are unchanged. The affected card/slicer styling is normalized to NEXUS light-card `#EFF5FF`, white slicer item bodies `#FFFFFF`, light-blue slicer headers `#EAF1FA`, dark legible typography `#122942`, blue value accents `#4EA8FF`, and existing lavender borders `#8F9BFF`. Card and slicer titles use **11pt**, slicer item text **10pt**. NEXUS dark page canvases remain `#091E33`.
+In both production and synthetic PBIR editions, existing native data bindings, filter selection modes, field projections, metric formulas, visual IDs and x/y/width/height are unchanged. The affected card/slicer styling is normalized to NEXUSENA light-card `#EFF5FF`, white slicer item bodies `#FFFFFF`, light-blue slicer headers `#EAF1FA`, dark legible typography `#122942`, blue value accents `#4EA8FF`, and existing lavender borders `#8F9BFF`. Card and slicer titles use **11pt**, slicer item text **10pt**. NEXUSENA dark page canvases remain `#091E33`.
 
 **Actual local Windows QA before hosted CI:** `python -m unittest discover -s tests -p 'test_powerbi_*.py' -q` → **81/81 tests PASS**; `python scripts/check_powerbi_release_handoff.py --output local-handoff-evidence.json` → **all six source gates PASS**, **zero layout warnings**. The new `tests/test_powerbi_card_slicer_palette.py` checks visual-type and source parity, unchanged native bound data visuals, readable title/filter text and absence of the targeted legacy colors across the 29 components per edition. `audit_powerbi_visuals.py` reports no legacy-green color warnings in source JSON. This is not a Desktop screenshot or authenticated production refresh.
 
@@ -151,29 +151,29 @@ In both production and synthetic PBIR editions, existing native data bindings, f
 
 **Observed in actual Power BI Desktop after loading and refreshing the synthetic PBIP:** the Transfer & Market Value report shows 24 demo transfers, KPI cards and a populated transaction evidence table. However, the previously restored **Transfers by Position** bound column chart at x=985, y=470 (248×201) was still **completely covered** by the editorial `KEY FINDINGS` textbox (x=985, y=436, 270×256, z=25000). The original source layout auditor counted overlapping data visuals but not textboxes occluding them; therefore the earlier zero-layout-warning result was a **false negative for this obstruction**.
 
-The narrative contained unverified general claims (e.g. approximately 60% of transfers occur at a discount) that did not agree with the synthetic fixture values shown on-screen. The story textbox is now replaced with a compact **TRANSFERS BY POSITION** 11pt NEXUS-navy section heading at x=985, y=436 (270×24). This ends at y=460 and leaves a 10px vertical gap before the bound chart begins at y=470. The original chart, the 615px transfer evidence table, their data projections and all positions are unchanged. The focused evidence-table test now guards the header's size, single paragraph, honest caption, surface color and separation from the chart in **both** PBIR editions.
+The narrative contained unverified general claims (e.g. approximately 60% of transfers occur at a discount) that did not agree with the synthetic fixture values shown on-screen. The story textbox is now replaced with a compact **TRANSFERS BY POSITION** 11pt NEXUSENA-navy section heading at x=985, y=436 (270×24). This ends at y=460 and leaves a 10px vertical gap before the bound chart begins at y=470. The original chart, the 615px transfer evidence table, their data projections and all positions are unchanged. The focused evidence-table test now guards the header's size, single paragraph, honest caption, surface color and separation from the chart in **both** PBIR editions.
 
 The Desktop screen evidence confirms the earlier hidden-chart defect but **a screenshot of the corrected state is still needed**. An authenticated **production** BigQuery refresh and 13-page Desktop acceptance remain independent mandatory checks. Hosted CircleCI remains opt-in and must **not** run before those steps. **Release HOLD.**
 
 
 ## Stage 8 — Editorial covers and low-noise provenance
 
-Home and Closing no longer present a large square logo plus a single-column navigation rail. The native PBIR changes in both editions add a **two-column, seven-module navigation grid** (347×54 tiles with a 70px row rhythm), a separate editorial description area, new typographic hierarchy and negative space on the NEXUS deep-navy canvas. Existing actionButton PageNavigation targets, text states, click behavior, and analytic data bindings are unchanged.
+Home and Closing no longer present a large square logo plus a single-column navigation rail. The native PBIR changes in both editions add a **two-column, seven-module navigation grid** (347×54 tiles with a 70px row rhythm), a separate editorial description area, new typographic hierarchy and negative space on the NEXUSENA deep-navy canvas. Existing actionButton PageNavigation targets, text states, click behavior, and analytic data bindings are unchanged.
 
-The canonical original NEXUS raster resource is retained unchanged. Both cover image visuals now reference the existing registered horizontal wordmark crop with a natural 2.1:1 aspect ratio: Home 288×138 and Closing 278×133. Other report logos remain registered as before. The covers now read **FOOTBALL, DECODED.** and **FROM EVIDENCE TO DECISIONS.**, with relevant editorial supporting copy.
+The canonical original NEXUSENA raster resource is retained unchanged. Both cover image visuals now reference the existing registered horizontal wordmark crop with a natural 2.1:1 aspect ratio: Home 288×138 and Closing 278×133. Other report logos remain registered as before. The covers now read **FOOTBALL, DECODED.** and **FROM EVIDENCE TO DECISIONS.**, with relevant editorial supporting copy.
 
 **Provenance is explicit but non-intrusive:** workspace/BigQuery pages have no synthetic-watermark components. The offline synthetic edition uses clean tab labels (no decorative DEMO prefix), but each of the 11 full-size pages includes a small visible **SYNTHETIC DATA / NOT REAL** notice; the two 560×320 hidden tooltip views inherit the synthetic parent page context. The offline Home additionally states the data are synthetic. This does not turn synthetic fixture values into real data; publish only honestly labeled captures.
 
-The source contract in tests/test_powerbi_editorial_provenance.py guards cover wordmark resource links, seven native interactive cards, canvas bounds, clean tab names and actual provenance differences across both editions. The visual/source audit, offline-demo checker and NEXUS project preflight were updated to protect that distinction.
+The source contract in tests/test_powerbi_editorial_provenance.py guards cover wordmark resource links, seven native interactive cards, canvas bounds, clean tab names and actual provenance differences across both editions. The visual/source audit, offline-demo checker and NEXUSENA project preflight were updated to protect that distinction.
 
 **Desktop acceptance remains HOLD**: run actual Power BI Desktop screenshots at 100% zoom and verify card click targets, logo crop, text wrapping, tooltip context and real BigQuery refresh. Source-only JSON tests are not screenshots.
 
 ## Stage 9 — Integrated editorial brand lockup, not a floating logo
 
-The brand mark is now treated as part of a consistent **visual identity architecture**. Two independent cover pages have compact 535:255-aspect official NEXUS wordmarks within aligned dark signature plates, subtle cyan entry lines and slim separators, concise research overlines, spacious hero titles and a disciplined Closing taxonomy. The old isolated upper-right logo placement on Home/Closing is replaced by editorial hierarchy and negative space.
+The brand mark is now treated as part of a consistent **visual identity architecture**. Two independent cover pages have compact 535:255-aspect official NEXUSENA wordmarks within aligned dark signature plates, subtle cyan entry lines and slim separators, concise research overlines, spacious hero titles and a disciplined Closing taxonomy. The old isolated upper-right logo placement on Home/Closing is replaced by editorial hierarchy and negative space.
 
 All seven analytical mastheads use a proportion-preserving 140x67 wordmark, dark backing and a consistent accent divider. Both hidden drillthrough views use 128x61 wordmarks with enough clearance from the functional Back button. The original registered PNG/SVG image resources are untouched and already registered; no AI-generated replacement was used. New editable native PBIR shape/text elements are paired identically in production and offline synthetic editions, without changes to queryState, DAX, schema, navigation destinations or synthetic disclosures.
 
-The new test_powerbi_integrated_brand_system.py regression checks signature container bounds, original asset references, proportional sizing, source parity of the native elements and logo/header/Back-button collision clearance. The NEXUS product preflight allows exactly two additional non-data header decorations per drillthrough page, preserving seven bound visuals per page.
+The new test_powerbi_integrated_brand_system.py regression checks signature container bounds, original asset references, proportional sizing, source parity of the native elements and logo/header/Back-button collision clearance. The NEXUSENA product preflight allows exactly two additional non-data header decorations per drillthrough page, preserving seven bound visuals per page.
 
 **Source validation on Windows:** 87/87 Power BI unit tests PASS, all six handoff source gates PASS, zero PBIR layout warnings, no visual binding errors. This is *not* a screenshot-based product-quality acceptance. User-reported brand aesthetics still need Power BI Desktop at 100% to validate image rendering, spacing and interactive focus. Release stays HOLD and hosted CircleCI remains explicitly deferred.

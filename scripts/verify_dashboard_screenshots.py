@@ -34,7 +34,7 @@ def validate() -> dict[str,int]:
                 raise AssertionError(f"Portfolio copy differs from current Desktop capture: {framed}")
     frame_files=list((BASE/"portfolio").glob("*.png"))
     if len(frame_files)!=9:raise AssertionError(f"Expected nine framed PNGs, got {len(frame_files)}")
-    gallery=BASE/"NEXUS_Football_Page_Gallery.png"
+    gallery=BASE/"NEXUSENA_Football_Page_Gallery.png"
     if not gallery.is_file():raise AssertionError("Gallery image missing")
     gd=gallery.read_bytes()
     if gd[:8]!=b"\x89PNG\r\n\x1a\n" or len(gd)<50000:

@@ -1,4 +1,4 @@
-"""NEXUS Football PBIR UX guard: source assertions only, not a Desktop render test."""
+"""NEXUSENA Football PBIR UX guard: source assertions only, not a Desktop render test."""
 import json
 import unittest
 from pathlib import Path

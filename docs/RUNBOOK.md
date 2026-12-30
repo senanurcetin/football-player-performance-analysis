@@ -164,7 +164,7 @@ dbt docs serve
 Generated files under `target/` are local artifacts and should not be committed.
 After generation, `python scripts/check_documentation_coverage.py` verifies that every model and physical model column has a description. Without BigQuery or a generated `target/catalog.json`, run `python scripts/check_declared_documentation.py` to check source SQL/YAML descriptions (46 models and 878 declared columns at the 19 October audit). **Offline declared coverage is not physical warehouse coverage**, so the catalog-based gate remains open.
 
-**Kaggle update, 19 October 2026:** Use `notebooks/nexus_football_offline_verification.ipynb` with CPU and Internet enabled; the report runner now rejects missing or mismatched full commit SHAs. A valid test report must include `source_commit_verification.status=passed` in addition to `overall_status=PASS`. See [Kaggle instructions](REPRODUCIBLE_OFFLINE_VERIFICATION_20261019.md).
+**Kaggle update, 19 October 2026:** Use `notebooks/nexusena_football_offline_verification.ipynb` with CPU and Internet enabled; the report runner now rejects missing or mismatched full commit SHAs. A valid test report must include `source_commit_verification.status=passed` in addition to `overall_status=PASS`. See [Kaggle instructions](REPRODUCIBLE_OFFLINE_VERIFICATION_20261019.md).
 
 ## Executed Windows offline verification — 19 October 2026
 
@@ -172,7 +172,7 @@ A connected SentinelX Windows agent successfully cloned the latest `main` into a
 
 ## Quota-free independent CPU verification
 
-When Desktop Commander is unavailable, use the [Colab/Kaggle verification notebook](../notebooks/nexus_football_offline_verification.ipynb) and [offline runbook](REPRODUCIBLE_OFFLINE_VERIFICATION_20261019.md). In an independent CPU checkout, execute `python scripts/run_offline_verification.py --phases source ml` and, only if green, `--phases full`. Keep the generated SHA-tagged JSON reports. The workflow does not execute BigQuery, hosted CI or model publication, and cloud-source verification still requires an authorized separate run.
+When Desktop Commander is unavailable, use the [Colab/Kaggle verification notebook](../notebooks/nexusena_football_offline_verification.ipynb) and [offline runbook](REPRODUCIBLE_OFFLINE_VERIFICATION_20261019.md). In an independent CPU checkout, execute `python scripts/run_offline_verification.py --phases source ml` and, only if green, `--phases full`. Keep the generated SHA-tagged JSON reports. The workflow does not execute BigQuery, hosted CI or model publication, and cloud-source verification still requires an authorized separate run.
 
 ## Research validation and controlled integration
 

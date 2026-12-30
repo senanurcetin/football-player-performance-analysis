@@ -25,7 +25,7 @@ The reporting cutoff is `MIN(TODAY(), MAX(source_latest_valuation_date))`. This 
 
 ## Historical images vs. present PBIR
 
-The obsolete six-image **green-era dashboard gallery and its README were deleted from the active repository**. The superseded editorial-cover SVG was removed too. No historical slide deck is shipped as the active product. The authoritative deliverable is the native, editable PBIR in `powerbi/workspace` and `powerbi/offline-demo`. The two report definitions have a NEXUS palette, but **have not been rendered in Desktop** to verify contrast, data, refresh or charts. Never substitute an invented dashboard screenshot.
+The obsolete six-image **green-era dashboard gallery and its README were deleted from the active repository**. The superseded editorial-cover SVG was removed too. No historical slide deck is shipped as the active product. The authoritative deliverable is the native, editable PBIR in `powerbi/workspace` and `powerbi/offline-demo`. The two report definitions have a NEXUSENA palette, but **have not been rendered in Desktop** to verify contrast, data, refresh or charts. Never substitute an invented dashboard screenshot.
 
 ## Repeatable source-level checks (without CI quota)
 
@@ -43,7 +43,7 @@ The demo preflight includes a 365-day SQL-contract guard and fixtures reconcilia
 
 **Actual editable report change:** the 365-day Transfer Success Analysis page has four **native data charts** edited in both `powerbi/workspace/FootballPlayerAnalysis` and `powerbi/offline-demo/FootballPlayerAnalysis`. The source changes are in each chart's `Report/definition/pages/4c63ad904b1db6e0d156/visuals/*/visual.json`, **not** generated cover art.
 
-| Panel | Visual type | Display title | NEXUS series color |
+| Panel | Visual type | Display title | NEXUSENA series color |
 | --- | --- | --- | --- |
 | Transfer count by position | Clustered bar | Observed transfers by position · 365d | `#4EA8FF` |
 | Mean transfer fee | Clustered column | Average transfer fee by position · 365d | `#8F9BFF` |
@@ -67,13 +67,13 @@ All **eight real charts** retain their original category/value query bindings an
 
 The expanded [source regression](../../../tests/test_powerbi_chart_design.py) checks JSON parity, chart types, visual titles, display settings and nonempty data query state. This is a **static source review without CI** — not evidence that Power BI Desktop refreshes, cross-filtering or dashboard page renders pass. Historic PNGs remain historic until the actual PBIR project is opened and visually captured.
 
-## Editorial NEXUS page compositions — 13 October 2026
+## Editorial NEXUSENA page compositions — 13 October 2026
 
-The presentation is one editable native PBIR report with **distinct, coordinated page compositions**, not different full-page pastel backgrounds. The current nine analytics/drillthrough pages share the NEXUS `#091E33` canvas; Home and Closing use `#071829`; only the two 560×320 contextual tooltip pages use pale `#E7F0FC` and `#E8ECFA` backgrounds. The earlier lavender/ice-blue page surfaces were superseded by the dark-unification changes in PR #44. See [the canonical 13-page canvas contract](../../BI_DESIGN_SYSTEM.md#current-pbir-canvas-contract-13-october-2026). All pages retain editable Power BI-native objects; there are no exported slide duplicates. Desktop visual acceptance remains HOLD.
+The presentation is one editable native PBIR report with **distinct, coordinated page compositions**, not different full-page pastel backgrounds. The current nine analytics/drillthrough pages share the NEXUSENA `#091E33` canvas; Home and Closing use `#071829`; only the two 560×320 contextual tooltip pages use pale `#E7F0FC` and `#E8ECFA` backgrounds. The earlier lavender/ice-blue page surfaces were superseded by the dark-unification changes in PR #44. See [the canonical 13-page canvas contract](../../BI_DESIGN_SYSTEM.md#current-pbir-canvas-contract-13-october-2026). All pages retain editable Power BI-native objects; there are no exported slide duplicates. Desktop visual acceptance remains HOLD.
 
 The visible report storyline now places **ML Model Reliability before Closing**, keeps the Home entry first, and uses clean page/tab labels without decorative emojis. The 365-day Transfer Success page has its own asymmetric evidence-chart composition.
 
-**In addition, 16 primary query-bound chart/table/card objects per report edition were recolored** at the object level, not just via the global theme. These cover Player Performance, Transfer & Market Value, Market Value Prediction and ML Model Reliability. Obsolete green or unbranded gray accents were replaced with NEXUS blue, lavender, navy and neutral shades. All existing DAX, query state and chart types are preserved. Smaller secondary objects still require visual inspection.
+**In addition, 16 primary query-bound chart/table/card objects per report edition were recolored** at the object level, not just via the global theme. These cover Player Performance, Transfer & Market Value, Market Value Prediction and ML Model Reliability. Obsolete green or unbranded gray accents were replaced with NEXUSENA blue, lavender, navy and neutral shades. All existing DAX, query state and chart types are preserved. Smaller secondary objects still require visual inspection.
 
 The four principal native charts on **Player Segmentation** and **Club & League Analysis** were given page-specific asymmetric layouts while respecting 1280×720 bounds, existing navigation bands and original data-binding roles. Source tests now assert paired workspace/offline positions, page background palette and no overlap among those four per-page chart objects. This is *source geometry only*; visible visual collision with other legacy objects still requires Desktop review.
 
@@ -85,7 +85,7 @@ The six obsolete green-era PNG files, their gallery index and the superseded edi
 2. Confirm Home opens initially. Test left-nav and Home links, plus hidden detail drillthroughs and both tooltips.
 3. Inspect every visible page, especially the three rebuilt pages. Verify chart types, populated data, units, titles, native and custom visuals, tooltips, axes and cross-filter behavior.
 4. Verify Transfer Success Analysis has four chart panels **and** four cohort/reliability cards. The success threshold is 20% over 365 days, not 90-day, and observed/eligible counts must reconcile. The demo reliability warning must not suggest the sample is decision-ready.
-5. Inspect Player Performance rates and Top N charts to ensure counts are not used in place of per-90 values. Check panel contrast against NEXUS dark/light surfaces and ensure no teal/green fragments remain.
+5. Inspect Player Performance rates and Top N charts to ensure counts are not used in place of per-90 values. Check panel contrast against NEXUSENA dark/light surfaces and ensure no teal/green fragments remain.
 6. Verify the `SYNTHETIC DEMO / NOT REAL DATA` watermark is readable on **all 11 full-size pages**, including when images are cropped.
 7. Capture authentic current Desktop-rendered screenshots only after passes 1–6. Do not edit old images to simulate success.
 8. On the production PBIP, authenticate BigQuery separately; reconcile source counts, transfer cohorts, labels and costs to governed SQL; check that DAX uses the populated 365-day label mart.
@@ -105,7 +105,7 @@ textbox containers obscuring pale hero typography, technical axis labels and an
 undifferentiated lavender value donut. This is **negative visual evidence** and
 supersedes prior source-only claims of completed dashboard modernization.
 
-A subsequent PBIR source change explicitly sets NEXUS navy header/side-panel
+A subsequent PBIR source change explicitly sets NEXUSENA navy header/side-panel
 fills on the six main analytical pages; changes the seven navigation shortcuts on
 those pages from emoji to aligned H/P/S/C/T/V/M monograms while **retaining page
 navigation targets**; disables Home/Closing textbox backgrounds; and replaces
@@ -134,13 +134,13 @@ python scripts/audit_powerbi_layout.py
 execution, full-page contrast inspection or current screenshot recapture was
 observed. The next release must use new authentic Desktop screenshots.
 
-## Original NEXUS brand image — 13 October 2026
+## Original NEXUSENA brand image — 13 October 2026
 
-The official NEXUS logo has been registered as a binary PBIR resource in the
+The official NEXUSENA logo has been registered as a binary PBIR resource in the
 BigQuery workspace and synthetic offline edition. Nine visible pages and two
 hidden drillthrough pages reference the same canonical image per edition.
 Original source identity is guarded by its Git blob SHA. A source-level
-`test_powerbi_nexus_logo.py` checks every image reference and its placement.
+`test_powerbi_nexusena_logo.py` checks every image reference and its placement.
 
 **Not yet verified in Desktop:** whether the `visualType=image` rendering,
 resource-loading behavior, default scaling and hero contrast are acceptable.
@@ -151,7 +151,7 @@ real-world model claims. Portfolio release remains **HOLD** until reviewed.
 ## Closing hero collision and route completion — 13 October 2026
 
 A source-geometry review found the previous Closing editorial text boxes ran
-behind the 300x300 registered NEXUS logo. The Closing text area now ends at
+behind the 300x300 registered NEXUSENA logo. The Closing text area now ends at
 x=863 while the logo starts at x=890, and the copy is tightened to
 **EVIDENCE. INSIGHT. ACTION.** The original brand image remains unchanged.
 
@@ -196,7 +196,7 @@ BigQuery refresh are **not** verified here. The portfolio release gate remains
 
 The native ML Reliability page had a source-level contrast defect: the
 model-reading guide rendered pale/white text over a very pale side panel.
-The side panel now uses `#102B47` NEXUS navy with legible `#E7F2FD`
+The side panel now uses `#102B47` NEXUSENA navy with legible `#E7F2FD`
 content, and the content box ends within its colored surface. The filter
 caption is corrected to the same contrast-safe treatment.
 
@@ -233,7 +233,7 @@ is a **source fix**; a fresh Desktop refresh is required to verify the six
 errors disappear. It does not establish anything about production BigQuery.
 
 The active report's source changes in both editions now cover:
-- A tightly cropped official NEXUS masthead wordmark (original brand bytes
+- A tightly cropped official NEXUSENA masthead wordmark (original brand bytes
   retained) at larger size; Home/Closing keep the original brand image.
 - Nine standard `#091E33` analytic/drillthrough canvases, unified blue
   chart palette and dark, high-contrast Performance KPI cards.
@@ -242,7 +242,7 @@ The active report's source changes in both editions now cover:
 - Six highly visible and readable bottom navigation legends, with lower
   visuals ending at or above y=671, legends beginning y=679, and no overlap.
 - Both 1280×720 legacy pastel full-page shapes in Transfer Detail and
-  Prediction Detail changed to NEXUS navy; green table stripe colors removed.
+  Prediction Detail changed to NEXUSENA navy; green table stripe colors removed.
 - Original demo provenance remains **only in the synthetic edition**.
   The production workspace edition never displays the synthetic watermark.
 

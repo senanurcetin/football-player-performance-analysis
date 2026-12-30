@@ -1,15 +1,15 @@
-# NEXUS Football — genuine Power BI Desktop screenshot gallery
+# NEXUSENA Football — genuine Power BI Desktop page gallery
 
-**Capture versus current source:** These 13 original PNGs represent Desktop before the later 27 October visual-format repair. They are not retouched or replaced. The PBIR sources were subsequently corrected for the fee-premium percentage scale, two currency tooltip formats and prediction-quality donut labels. These file changes have passed offline regression; no subsequent Desktop render is claimed. See [current verification](../../WORKINTECH_STATUS_AND_VISUAL_RELEASE_20261027.md).
+**Capture versus current source:** These 13 PNGs were exported from Power BI Desktop on 30 December 2026, after the NEXUSENA rename and a BigQuery refresh. They are not retouched. They come from a temporary working copy of the [28 October PBIP](../../../powerbi/workintech-20261028/README.md) that differs from the versioned source in three ways: two duplicate inactive relationships were removed because Desktop refused to open the model with them, three tables received the BigQuery connection options the other 31 already use, and the four hidden pages were made visible for the export. The versioned source still has the duplicate relationships. See the [capture manifest](capture_manifest.json).
 
 
-**Latest capture: 27 October 2026.** The images are genuine user-supplied Power BI Desktop screenshots from the Workintech-connected report, not fabricated diagrams, an offline synthetic demo, or images of a current live football feed.
+**Latest capture: 30 December 2026.** The images show the real Workintech-connected report, not fabricated diagrams, an offline synthetic demo, or a current live football feed. The earlier 27 October captures with the former logo remain in Git history.
 
-![27 October 2026 nine-page NEXUS Power BI gallery](NEXUS_Football_Page_Gallery.png)
+![30 December 2026 nine-page NEXUSENA Power BI gallery](NEXUSENA_Football_Page_Gallery.png)
 
 ## Nine presentation pages
 
-| # | Page | Current original Desktop PNG | Presentation copy |
+| # | Page | Desktop export PNG | Presentation copy |
 | --- | --- | --- | --- |
 | 01 | Home / Football Decoded | [Original](production/01_home.png) | [PNG](portfolio/01_home.png) |
 | 02 | Player Performance Analysis | [Original](production/02_player_performance.png) | [PNG](portfolio/02_player_performance.png) |
@@ -32,12 +32,12 @@ The portfolio and production PNGs are byte-identical for the nine main pages; no
 
 ## Provenance, checks and limitations
 
-- Original user folder: C:\Users\MONSTER\Downloads\futbol; screenshot timestamps 21:27–21:36 on 27 October 2026.
-- Nine main pages are approximately 2,4k × 1,2k pixels. Two hidden tooltip images are about 550 × 315 pixels. Different dimensions are expected.
-- The [capture manifest](capture_manifest.json) records **all 13 original file names, exact pixel sizes, SHA-256 hashes, page identities, source edition and known visible defects**.
+- Method: Power BI Desktop, File > Export > Export to PDF, on 30 December 2026; each PDF page was rendered to PNG and cropped to the report page.
+- The eleven full pages are 2560 × 1440 pixels. The two hidden tooltip images are 1120 × 640 pixels. Different dimensions are expected.
+- The [capture manifest](capture_manifest.json) records **the source page, exact pixel size, SHA-256 hash, page identity, source edition and known visible defects of all 13 images**.
 - Run: python scripts/verify_dashboard_screenshots.py. This checks source hashes, portfolio identity, expected page counts and local README links.
 - Regenerate the overview gallery on Windows using scripts/build_dashboard_gallery.ps1; it reads the original PNGs without altering their pixels.
 - The earlier 17 October screenshots were backed up outside the source tree in the local recovery folder. Git history also retains previous versions.
 - These images show real imported Power BI Desktop data. They do **not** establish up-to-the-minute event freshness, the correctness of every KPI, selected-player navigation, Service scheduled refresh, or final external-publication approval.
 
-**Visible known issues on 27 October:** incorrect M% scale in the fee premium chart on page 06, anomalously scaled currency in both tooltips, truncated quality-donut label and table text, and unselected-player placeholders. See the [current execution and release record](../../WORKINTECH_STATUS_AND_VISUAL_RELEASE_20261027.md).
+**Visible known issues on 30 December:** unscaled currency in both tooltips, truncated table and donut-legend text, a small white text box on the closing page, and unselected-player placeholders. The incorrect M% scale on page 06, seen on 27 October, no longer appears. See the [27 October execution and release record](../../WORKINTECH_STATUS_AND_VISUAL_RELEASE_20261027.md) for the history.

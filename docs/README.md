@@ -1,4 +1,4 @@
-# NEXUS Football Intelligence — documentation index
+# NEXUSENA Football Intelligence — documentation index
 
 **Current edition: 28 October 2026.** Start with [current verification status](PROJECT_STATUS.md), the [34-source owner-accepted PBIP](../powerbi/workintech-20261028/FootballPlayerAnalysis/FootballPlayerAnalysis.pbip), and [reversible local promotion evidence](WORKINTECH_PRODUCTION_PROMOTION_20261028.md).
 
@@ -18,7 +18,7 @@
 | Historical data quality | [Data quality and validation](DATA_QUALITY.md) | **June 2026** warehouse snapshot, not current source freshness |
 | ML model and assumptions | [Market-value ML methodology](PLAYER_MARKET_VALUE_ML.md) | Historical v5 results, corrected chronology and release limitations |
 | Native Power BI semantics | [Power BI modeling](POWER_BI_MODELING.md) | Measures, filter context and EUR / percentage interpretation |
-| NEXUS style and file editions | [BI design system](BI_DESIGN_SYSTEM.md) | Editable real PBIP vs. clearly synthetic offline fixtures |
+| NEXUSENA style and file editions | [BI design system](BI_DESIGN_SYSTEM.md) | Editable real PBIP vs. clearly synthetic offline fixtures |
 | BI source and screenshot evidence | [Power BI visual QA](POWER_BI_VISUAL_QA.md) | 13 captured screens and the as-of-date limitation |
 | Desktop handling | [Power BI Desktop handoff](POWER_BI_DESKTOP_HANDOFF.md) | Actual Desktop checks and permitted refresh |
 | Reproduction and operations | [Runbook](RUNBOOK.md) | Local checks, isolated Windows validation and approved data work |
@@ -38,7 +38,7 @@
 | [Same-day valuation event grain — 19 Oct](ML_VALUATION_EVENT_GRAIN_AUDIT_20261019.md) | Canonical player-date rule and conflict exclusion policy | Actual excluded source keys/counts unknown |
 | [Original research plan — 18 Oct](ANALYTICS_ENGINEERING_EXECUTION_PLAN_20261018.md) | Prioritized requirements with later status addendum | Treat its original phase descriptions as historical |
 | [17 Oct Power BI image and KPI audit](POWER_BI_HISTORICAL_VALUE_AUDIT_20261018.md) | 13 screenshots, static values and 365-day definition discrepancy | No new authenticated source reconciliation |
-| [27 October genuine screenshots and manifest](assets/screenshots/README.md) | 13 original captured PNGs | Captured before later visual-format corrections |
+| [30 December genuine page images and manifest](assets/screenshots/README.md) | 13 PNGs exported from Desktop | Replaces the 27 October captures; tooltip currency format still open |
 | [Archived Power BI design/incident records](archive/README.md) | **19 historical technical records** | Not current acceptance documents |
 
 ## Folder structure and maintenance rules

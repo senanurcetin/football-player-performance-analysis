@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""NEXUS Football Workintech PBIP release-readiness assessment (offline).
+"""NEXUSENA Football Workintech PBIP release-readiness assessment (offline).
 
 Read-only: never signs in, refreshes, queries BigQuery, modifies PBIP/PNG,
 removes duplicate tables, triggers CI, or requests new screenshots.

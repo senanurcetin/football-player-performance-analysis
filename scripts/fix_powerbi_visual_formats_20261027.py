@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic offline repair of five NEXUS Football Power BI visual formats.
+"""Deterministic offline repair of five NEXUSENA Football Power BI visual formats.
 
 Uses existing Desktop captures as defect evidence; no new screenshots requested.
 No BigQuery work, no DAX logic edit, no model/relationship or data deletion.
@@ -14,7 +14,7 @@ import zipfile
 from datetime import datetime
 from pathlib import Path
 
-DEFAULT=Path(r"C:\Users\MONSTER\Documents\NEXUS-Football-PBI\FootballPlayerAnalysis")
+DEFAULT=Path(r"C:\Users\MONSTER\Documents\NEXUSENA-Football-PBI\FootballPlayerAnalysis")
 ITEMS={
  "Report/definition/pages/292e3d92e92693c05047/visuals/0839d8ed3d7479a01f32/visual.json":
   ('percent_axis','1000000D','1D',2),
@@ -116,7 +116,7 @@ def main():
    raise RuntimeError('Backup integrity failed; no PBIP files changed')
  for path,(raw,corrected) in changes.items():
   if path.read_bytes()!=raw:raise RuntimeError('Concurrent change detected: '+str(path))
-  with tempfile.NamedTemporaryFile(dir=path.parent,prefix='.nexus-visual-format-',delete=False) as tmp:
+  with tempfile.NamedTemporaryFile(dir=path.parent,prefix='.nexusena-visual-format-',delete=False) as tmp:
    staged=Path(tmp.name);tmp.write(corrected)
   try:os.replace(staged,path)
   finally:
@@ -136,7 +136,7 @@ def main():
          'model_relationships_changed':False,
          'screenshots_reused':'27 October genuine Desktop captures; NO NEW SCREENSHOTS',
          'runtime_render_verified':False}
- audit=backupdir/('NEXUS-visual-format-repair-'+stamp+'.json')
+ audit=backupdir/('NEXUSENA-visual-format-repair-'+stamp+'.json')
  audit.write_text(json.dumps(record,ensure_ascii=False,indent=2),encoding='utf-8')
  print('TARGETED_VISUAL_FORMAT_SOURCE_PATCH_PASS',len(actual),'files')
  print('BACKUP',backup)

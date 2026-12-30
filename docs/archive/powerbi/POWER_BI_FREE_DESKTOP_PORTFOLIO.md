@@ -1,4 +1,4 @@
-# NEXUS Football — professional reporting without a paid Power BI seat
+# NEXUSENA Football — professional reporting without a paid Power BI seat
 
 > **Archived historical record — 17 October 2026.** This document preserves prior engineering decisions and evidence; it is not the current delivery status. For current verified vs. pending checks, see [Project status](../../PROJECT_STATUS.md) and the [documentation index](../../README.md).
 
@@ -15,7 +15,7 @@ Power BI Desktop can author and inspect a local editable PBIP without Power BI P
 
 ## Native-first, zero-third-party visual policy
 
-The report's 13 editable PBIR pages currently use built-in Power BI report elements: cards, standard charts, tables, matrix, slicers, first-party button slicer (`advancedSlicerVisual`), text, navigation and original registered NEXUS images. Four legacy custom-visual registrations (lollipop, lollipop-column, radar and risk heatmap) were unused anywhere in either report's actual visual definitions; their stale manifest entries were removed **without changing any bound visual**.
+The report's 13 editable PBIR pages currently use built-in Power BI report elements: cards, standard charts, tables, matrix, slicers, first-party button slicer (`advancedSlicerVisual`), text, navigation and original registered NEXUSENA images. Four legacy custom-visual registrations (lollipop, lollipop-column, radar and risk heatmap) were unused anywhere in either report's actual visual definitions; their stale manifest entries were removed **without changing any bound visual**.
 
 The new `tests/test_powerbi_free_desktop_visuals.py` checks that neither report edition registers unused public custom visuals and that all current `visualType` values are first-party types. This does *not* prove all installed Desktop versions render all first-party types correctly; test the button slicer and other UI interactions in a current Desktop build.
 
@@ -34,7 +34,7 @@ python -m unittest discover -s tests -p "test_powerbi_*.py" -q
 
 | Surface | Inspect in Power BI Desktop |
 | --- | --- |
-| Home | Original transparent NEXUS wordmark; the real BigQuery-derived QUALITY AUDIT label; seven navigation targets |
+| Home | Original transparent NEXUSENA wordmark; the real BigQuery-derived QUALITY AUDIT label; seven navigation targets |
 | Player Performance | Per-90 calculations, filters, sorted players, names and 100% zoom labels |
 | Player Segmentation | Position populations, age cohorts and value labels; no false machine-learning segmentation claim |
 | Club & League | Win-rate scale, club/competition grain separation and goal differences |
