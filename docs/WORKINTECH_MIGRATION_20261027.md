@@ -1,5 +1,7 @@
 # Workintech recovery — isolated warehouse and Power BI source plan (27 October 2026)
 
+> **Dataset names:** since 30 December 2026 this document uses the `nexusena_football_*` names. The October load itself wrote to `nexus_football_*`; the new datasets are verified copies of those.
+
 **EXECUTION UPDATE (27 October evening):** The authorization/build work described below as future work was subsequently carried out by the Windows owner: 12 sources loaded, 46 dbt models materialized, snapshots and 243 dbt tests passed, seven ML outputs published, and a 31/31 physical Power BI contract passed. The previous procedural text is the *initial plan*, not the current result. See [27 October verified Workintech release record](WORKINTECH_STATUS_AND_VISUAL_RELEASE_20261027.md) and the [Desktop screenshot manifest](assets/screenshots/capture_manifest.json). The owner Desktop imported report has 31 governed plus 34 additional/duplicate BigQuery TMDL table definitions; reconciliation remains open.
 
 
