@@ -171,7 +171,7 @@ table dim_national_teams
 		mode: import
 		source =
 				let
-				    Kaynak = GoogleBigQuery.Database([Implementation="2.0"]),
+				    Kaynak = GoogleBigQuery.Database([Implementation="2.0",UseStorageApi=false,BillingProject="workintech-working"]),
 				    #"workintech-working_Database" = Kaynak{[Name="workintech-working",Kind="Database"]}[Data],
 				    nexus_football_mart_Schema = #"workintech-working_Database"{[Name="nexus_football_mart",Kind="Schema"]}[Data],
 				    dim_national_teams_Table = nexus_football_mart_Schema{[Name="dim_national_teams",Kind="Table"]}[Data]

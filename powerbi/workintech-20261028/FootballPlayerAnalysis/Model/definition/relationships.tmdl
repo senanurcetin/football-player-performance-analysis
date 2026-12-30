@@ -402,20 +402,6 @@ relationship AutoDetected_e38dc184-4bf2-47b9-b29d-5a454b7da427
 	fromColumn: fct_player_match_performance.game_id
 	toColumn: fct_match.game_id
 
-relationship AutoDetected_ff118698-0e7d-46d3-992f-240d76ee2478
-	isActive: false
-	crossFilteringBehavior: bothDirections
-	fromCardinality: one
-	fromColumn: ml_player_market_value_current_predictions.scoring_row_key
-	toColumn: ml_player_market_value_scoring.scoring_row_key
-
-relationship AutoDetected_88f5c046-bfaa-42b7-b4e0-701f3c101600
-	isActive: false
-	crossFilteringBehavior: bothDirections
-	fromCardinality: one
-	fromColumn: ml_player_market_value_feature_drift.feature
-	toColumn: ml_player_market_value_feature_importance.feature
-
 relationship AutoDetected_19e2f486-3e68-4709-a336-d0e9e62fe39a
 	isActive: false
 	crossFilteringBehavior: bothDirections
